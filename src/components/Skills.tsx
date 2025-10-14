@@ -134,9 +134,9 @@ const Skills = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
               Skills & Expertise
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              A comprehensive toolkit spanning product, technology, and business strategy
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  A comprehensive toolkit spanning product, technology, and business strategy
+                </p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -163,7 +163,7 @@ const Skills = () => {
                       <Badge 
                         key={i}
                         variant="outline"
-                        className="text-xs border-white/20 text-white/80 hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
+                            className="text-xs border-white/30 text-white hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
                       >
                         {skill}
                       </Badge>

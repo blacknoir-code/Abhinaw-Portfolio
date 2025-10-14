@@ -35,9 +35,9 @@ const Contact = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-violet-200 to-indigo-200 bg-clip-text text-transparent">
               Let's Connect
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              Open to exciting product opportunities, collaborations, and conversations about building impactful solutions
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  Open to exciting product opportunities, collaborations, and conversations about building impactful solutions
+                </p>
           </motion.div>
 
           <motion.div
@@ -58,7 +58,7 @@ const Contact = () => {
                     <Mail className="h-6 w-6 text-white" />
                   </div>
                   <div className="flex-1">
-                    <p className="text-sm text-white/60 mb-1">Email</p>
+                        <p className="text-sm text-white/80 mb-1">Email</p>
                     <p className="font-semibold text-white group-hover:text-indigo-300 transition-colors">
                       abhinaw@example.com
                     </p>
@@ -77,7 +77,7 @@ const Contact = () => {
                     <Linkedin className="h-6 w-6 text-white" />
                   </div>
                   <div className="flex-1">
-                    <p className="text-sm text-white/60 mb-1">LinkedIn</p>
+                        <p className="text-sm text-white/80 mb-1">LinkedIn</p>
                     <p className="font-semibold text-white group-hover:text-rose-300 transition-colors">
                       Abhinaw Anand
                     </p>
@@ -96,7 +96,7 @@ const Contact = () => {
                     <Github className="h-6 w-6 text-white" />
                   </div>
                   <div className="flex-1">
-                    <p className="text-sm text-white/60 mb-1">GitHub</p>
+                        <p className="text-sm text-white/80 mb-1">GitHub</p>
                     <p className="font-semibold text-white group-hover:text-violet-300 transition-colors">
                       @abhinaw-anand
                     </p>
@@ -115,7 +115,7 @@ const Contact = () => {
                     <ExternalLink className="h-6 w-6 text-white" />
                   </div>
                   <div className="flex-1">
-                    <p className="text-sm text-white/60 mb-1">Current Venture</p>
+                        <p className="text-sm text-white/80 mb-1">Current Venture</p>
                     <p className="font-semibold text-white group-hover:text-amber-300 transition-colors">
                       Nexorea.com
                     </p>
@@ -159,9 +159,9 @@ const Contact = () => {
             variants={fadeUpVariants}
             custom={2}
           >
-            <p className="text-sm text-white/60">
-              Based in India • Open to remote and hybrid opportunities • Available for freelance projects
-            </p>
+                <p className="text-sm text-white/80">
+                  Based in India • Open to remote and hybrid opportunities • Available for freelance projects
+                </p>
           </motion.div>
         </div>
       </div>

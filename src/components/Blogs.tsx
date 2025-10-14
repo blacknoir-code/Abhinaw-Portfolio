@@ -92,9 +92,9 @@ const Blogs = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-amber-200 to-rose-200 bg-clip-text text-transparent">
               Blog & Insights
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              Sharing thoughts on product management, technology, and building impactful solutions
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  Sharing thoughts on product management, technology, and building impactful solutions
+                </p>
           </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -119,29 +119,29 @@ const Blogs = () => {
                   </div>
 
                   <div className="p-6">
-                    <div className="flex items-center gap-4 text-sm text-white/60 mb-3">
-                      <div className="flex items-center gap-1">
-                        <Calendar className="h-4 w-4" />
-                        <span>{blog.date}</span>
-                      </div>
-                      <span>•</span>
-                      <span>{blog.readTime}</span>
-                    </div>
+                        <div className="flex items-center gap-4 text-sm text-white/80 mb-3">
+                          <div className="flex items-center gap-1">
+                            <Calendar className="h-4 w-4" />
+                            <span>{blog.date}</span>
+                          </div>
+                          <span>•</span>
+                          <span>{blog.readTime}</span>
+                        </div>
 
                     <h3 className="text-xl font-bold text-white mb-3 group-hover:text-amber-300 transition-colors line-clamp-2">
                       {blog.title}
                     </h3>
 
-                    <p className="text-white/70 text-sm mb-4 line-clamp-3 leading-relaxed">
-                      {blog.description}
-                    </p>
+                        <p className="text-white text-sm mb-4 line-clamp-3 leading-relaxed">
+                          {blog.description}
+                        </p>
 
                     <div className="flex flex-wrap gap-2 mb-4">
                       {blog.tags.map((tag, i) => (
                         <Badge 
                           key={i}
                           variant="outline"
-                          className="border-white/20 text-white/80 hover:bg-white/10 hover:border-amber-400/50 hover:text-amber-300 text-xs transition-all duration-300"
+                              className="border-white/30 text-white hover:bg-white/10 hover:border-amber-400/50 hover:text-amber-300 text-xs transition-all duration-300"
                         >
                           {tag}
                         </Badge>

@@ -137,9 +137,9 @@ const Projects = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-rose-200 to-violet-200 bg-clip-text text-transparent">
               Featured Projects
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              Showcasing impactful products and solutions across diverse domains
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  Showcasing impactful products and solutions across diverse domains
+                </p>
           </motion.div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -207,19 +207,19 @@ const Projects = () => {
                       )}
                     </div>
 
-                    <p className="text-white/80 mb-4 leading-relaxed">
-                      {project.description}
-                    </p>
+                        <p className="text-white mb-4 leading-relaxed">
+                          {project.description}
+                        </p>
 
                     <div className="space-y-2 mb-4">
                       <p className="text-sm font-semibold text-white">Key Impact:</p>
                       <ul className="space-y-1">
-                        {project.impact.map((item, i) => (
-                          <li key={i} className="flex items-start gap-2 text-sm text-white/70">
-                            <span className="inline-block w-1 h-1 rounded-full bg-rose-400 mt-1.5 flex-shrink-0" />
-                            <span>{item}</span>
-                          </li>
-                        ))}
+                            {project.impact.map((item, i) => (
+                              <li key={i} className="flex items-start gap-2 text-sm text-white">
+                                <span className="inline-block w-1 h-1 rounded-full bg-rose-400 mt-1.5 flex-shrink-0" />
+                                <span>{item}</span>
+                              </li>
+                            ))}
                       </ul>
                     </div>
 
@@ -228,7 +228,7 @@ const Projects = () => {
                         <Badge 
                           key={i}
                           variant="outline"
-                          className="border-white/20 text-white/80 hover:bg-white/10 hover:border-rose-400/50 hover:text-rose-300 transition-all duration-300"
+                              className="border-white/30 text-white hover:bg-white/10 hover:border-rose-400/50 hover:text-rose-300 transition-all duration-300"
                         >
                           {tag}
                         </Badge>

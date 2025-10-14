@@ -68,7 +68,7 @@ const About = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-indigo-200 to-rose-200 bg-clip-text text-transparent">
               About Me
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
+            <p className="text-lg text-white/90 max-w-2xl mx-auto">
               A blend of analytical thinking, technical expertise, and strategic product vision
             </p>
           </motion.div>
@@ -93,10 +93,10 @@ const About = () => {
                   <div className="text-3xl font-bold bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent mb-2">
                     {item.value}
                   </div>
-                  <div className="font-semibold text-white/90 mb-1">
+                  <div className="font-semibold text-white mb-1">
                     {item.label}
                   </div>
-                  <div className="text-sm text-white/60">
+                  <div className="text-sm text-white/80">
                     {item.description}
                   </div>
                 </Card>
@@ -114,20 +114,20 @@ const About = () => {
           >
             <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm">
               <div className="prose prose-lg max-w-none">
-                <p className="text-lg text-white/80 leading-relaxed mb-6">
+                <p className="text-lg text-white leading-relaxed mb-6">
                   I'm a <span className="font-semibold text-indigo-300">Product Manager</span> passionate about building 
                   AI-driven solutions that solve real user problems. Currently co-founding{" "}
                   <span className="font-semibold text-rose-300">Nexorea</span>, an AI mental wellness diary targeting India's 
                   high-growth health market.
                 </p>
-                <p className="text-lg text-white/80 leading-relaxed mb-6">
+                <p className="text-lg text-white leading-relaxed mb-6">
                   My approach combines <span className="font-semibold text-indigo-300">rigorous data analysis</span>,{" "}
                   <span className="font-semibold text-violet-300">user research</span>, and{" "}
                   <span className="font-semibold text-amber-300">strategic execution</span>. I've led products 
                   from 0-to-1, securing investments, improving conversion rates by up to 43%, and launching 
                   to thousands of users with 70%+ DAU retention.
                 </p>
-                <p className="text-lg text-white/80 leading-relaxed">
+                <p className="text-lg text-white leading-relaxed">
                   With a foundation in <span className="font-semibold text-white">Mathematics, Computing, and Statistics</span> from 
                   IIT Kharagpur, I bridge the gap between technical possibilities and business impact, 
                   turning insights into scalable product solutions.

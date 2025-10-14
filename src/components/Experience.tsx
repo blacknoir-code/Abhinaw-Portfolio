@@ -134,25 +134,25 @@ const Experience = () => {
               
               <div className="flex-1">
                 <h3 className="text-2xl font-bold text-white mb-2">{exp.company}</h3>
-                <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-white/60 mb-2">
-                  <span className="font-semibold text-indigo-300">{exp.role}</span>
-                  <span className="hidden sm:inline">•</span>
-                  <span className="text-sm">{exp.period}</span>
-                </div>
-                <p className="text-sm text-white/70 italic">
-                  {exp.description}
-                </p>
+                    <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-white/80 mb-2">
+                      <span className="font-semibold text-indigo-300">{exp.role}</span>
+                      <span className="hidden sm:inline">•</span>
+                      <span className="text-sm">{exp.period}</span>
+                    </div>
+                    <p className="text-sm text-white/90 italic">
+                      {exp.description}
+                    </p>
               </div>
             </div>
 
             {/* Achievements */}
             <ul className="space-y-2">
-              {exp.achievements.map((achievement: string, i: number) => (
-                <li key={i} className="flex items-start gap-3 text-white/80">
-                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
-                  <span className="text-sm leading-relaxed">{achievement}</span>
-                </li>
-              ))}
+                  {exp.achievements.map((achievement: string, i: number) => (
+                    <li key={i} className="flex items-start gap-3 text-white">
+                      <span className="inline-block w-1.5 h-1.5 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
+                      <span className="text-sm leading-relaxed">{achievement}</span>
+                    </li>
+                  ))}
             </ul>
 
             {/* Skills */}
@@ -161,7 +161,7 @@ const Experience = () => {
                 <Badge 
                   key={i} 
                   variant="outline"
-                  className="border-white/20 text-white/80 hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
+                      className="border-white/30 text-white hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
                 >
                   {skill}
                 </Badge>
@@ -200,9 +200,9 @@ const Experience = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-amber-200 to-cyan-200 bg-clip-text text-transparent">
               Experience
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              Driving impact through strategic product development and data-driven execution
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  Driving impact through strategic product development and data-driven execution
+                </p>
           </motion.div>
 
           <Tabs defaultValue="entrepreneurial" className="w-full">

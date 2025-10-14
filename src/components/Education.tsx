@@ -34,9 +34,9 @@ const Education = () => {
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-violet-200 to-amber-200 bg-clip-text text-transparent">
               Education & Achievements
             </h2>
-            <p className="text-lg text-white/60 max-w-2xl mx-auto">
-              Strong academic foundation in Mathematics, Computing, and Statistics
-            </p>
+                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+                  Strong academic foundation in Mathematics, Computing, and Statistics
+                </p>
           </motion.div>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
@@ -60,17 +60,17 @@ const Education = () => {
                     <p className="text-indigo-300 font-semibold mb-1">
                       Dual Degree (BS-MS) • 5 Years
                     </p>
-                    <p className="text-white/80 mb-2">
+                    <p className="text-white mb-2">
                       B.S.(Hons.) in Mathematics and Computing
                     </p>
-                    <p className="text-white/80 mb-3">
+                    <p className="text-white mb-3">
                       M.S. in Statistics and Data Science
                     </p>
                     <div className="flex items-center gap-2">
-                      <span className="text-sm text-white/60">CGPA:</span>
+                      <span className="text-sm text-white/80">CGPA:</span>
                       <span className="font-semibold text-white">6.72 / 10</span>
                     </div>
-                    <p className="text-sm text-white/60 mt-2">
+                    <p className="text-sm text-white/80 mt-2">
                       Expected Graduation: 2025
                     </p>
                   </div>
@@ -103,13 +103,13 @@ const Education = () => {
                           <p className="font-semibold text-white">
                             Campus Winner - Tata Elxsi TELIPORT
                           </p>
-                          <p className="text-sm text-white/60 mb-2">
-                            Top 10 nationwide among 7,000+ teams
-                          </p>
-                          <p className="text-sm text-white/70">
-                            Developed solution for navigation system multipath interference, 
-                            boosting signal accuracy by 30%
-                          </p>
+                              <p className="text-sm text-white/80 mb-2">
+                                Top 10 nationwide among 7,000+ teams
+                              </p>
+                              <p className="text-sm text-white">
+                                Developed solution for navigation system multipath interference,
+                                boosting signal accuracy by 30%
+                              </p>
                         </div>
                       </div>
 
@@ -119,12 +119,12 @@ const Education = () => {
                           <p className="font-semibold text-white">
                             Gold Winner - Open IIT Case Study
                           </p>
-                          <p className="text-sm text-white/60 mb-2">
-                            IIT Kharagpur
-                          </p>
-                          <p className="text-sm text-white/70">
-                            Designed B2C artisanal marketplace with scalable revenue model
-                          </p>
+                              <p className="text-sm text-white/80 mb-2">
+                                IIT Kharagpur
+                              </p>
+                              <p className="text-sm text-white">
+                                Designed B2C artisanal marketplace with scalable revenue model
+                              </p>
                         </div>
                       </div>
                     </div>
@@ -147,11 +147,11 @@ const Education = () => {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="font-semibold text-white mb-1">CBSE Class XII</p>
-                    <p className="text-sm text-white/60">Jawahar Navodaya Vidyalaya</p>
+                    <p className="text-sm text-white/80">Jawahar Navodaya Vidyalaya</p>
                   </div>
                   <div className="text-right">
                     <p className="text-2xl font-bold text-cyan-300">92.8%</p>
-                    <p className="text-xs text-white/60">2020</p>
+                        <p className="text-xs text-white/80">2020</p>
                   </div>
                 </div>
               </Card>
@@ -168,11 +168,11 @@ const Education = () => {
                 <div className="flex items-center justify-between">
                   <div>
                     <p className="font-semibold text-white mb-1">CBSE Class X</p>
-                    <p className="text-sm text-white/60">Jawahar Navodaya Vidyalaya</p>
+                    <p className="text-sm text-white/80">Jawahar Navodaya Vidyalaya</p>
                   </div>
                   <div className="text-right">
                     <p className="text-2xl font-bold text-violet-300">82.8%</p>
-                    <p className="text-xs text-white/60">2018</p>
+                        <p className="text-xs text-white/80">2018</p>
                   </div>
                 </div>
               </Card>
