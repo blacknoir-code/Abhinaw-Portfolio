@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Calendar } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 const Blogs = () => {
   const blogs = [
@@ -12,7 +13,7 @@ const Blogs = () => {
       description: "How we built an AI-powered mental wellness platform from scratch, validated it with 150+ users, and achieved 62% higher engagement through strategic product decisions.",
       image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
       tags: ["AI/ML", "Product Management", "Startups"],
-      link: "#"
+      link: "/blog/1"
     },
     {
       title: "From 0 to 5000 Users in 5 Days: The Notifetch Story",
@@ -21,7 +22,7 @@ const Blogs = () => {
       description: "A deep dive into rapid product launches, user acquisition strategies, and how we achieved 70% DAU in the first week through data-driven iteration.",
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
       tags: ["Product Launch", "Growth", "Case Study"],
-      link: "#"
+      link: "/blog/2"
     },
     {
       title: "IoT in B2B: Protecting Revenue Through Smart Hardware",
@@ -30,7 +31,7 @@ const Blogs = () => {
       description: "How we leveraged IoT technology to protect INR 35L in revenue and reduce asset misuse by 62% in a competitive rental market.",
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop",
       tags: ["IoT", "B2B", "Product Innovation"],
-      link: "#"
+      link: "/blog/3"
     },
     {
       title: "The Product Manager's Guide to User Research",
@@ -39,7 +40,7 @@ const Blogs = () => {
       description: "Key frameworks and techniques for conducting effective user interviews, surveys, and usability testing that actually drive product decisions.",
       image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
       tags: ["User Research", "Product Management", "Framework"],
-      link: "#"
+      link: "/blog/4"
     },
     {
       title: "Designing for Scale: Architecture Decisions at 6K+ DAU",
@@ -48,7 +49,7 @@ const Blogs = () => {
       description: "Technical architecture decisions, performance optimizations, and scalability considerations when building products for thousands of daily active users.",
       image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop",
       tags: ["Architecture", "Scalability", "Performance"],
-      link: "#"
+      link: "/blog/5"
     },
     {
       title: "Data-Driven Product Development: A Practical Guide",
@@ -57,7 +58,7 @@ const Blogs = () => {
       description: "How to leverage analytics, A/B testing, and user feedback to make informed product decisions and drive measurable business outcomes.",
       image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
       tags: ["Analytics", "Data Science", "Product Strategy"],
-      link: "#"
+      link: "/blog/6"
     }
   ];
 
@@ -148,13 +149,13 @@ const Blogs = () => {
                       ))}
                     </div>
 
-                    <a 
-                      href={blog.link}
+                    <Link 
+                      to={blog.link}
                       className="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200 transition-colors text-xs sm:text-sm font-medium"
                     >
                       Read More
                       <ExternalLink className="h-3 w-3 sm:h-4 sm:w-4" />
-                    </a>
+                    </Link>
                   </div>
                 </Card>
               </motion.div>
