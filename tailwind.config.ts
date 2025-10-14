@@ -112,6 +112,9 @@ export default {
       boxShadow: {
         elegant: "var(--shadow-elegant)",
         card: "var(--shadow-card)",
+        "indigo-glow": "var(--indigo-glow)",
+        "rose-glow": "var(--rose-glow)",
+        "violet-glow": "var(--violet-glow)",
       },
     },
   },

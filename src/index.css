@@ -52,36 +52,41 @@ All colors MUST be HSL.
     --background: 0 0% 1%; /* Deep black like #030303 */
     --foreground: 0 0% 95%;
 
-    --card: 0 0% 5%;
+    --card: 0 0% 3%;
     --card-foreground: 0 0% 95%;
 
-    --popover: 0 0% 5%;
+    --popover: 0 0% 3%;
     --popover-foreground: 0 0% 95%;
 
-    --primary: 240 100% 70%; /* Bright indigo */
+    --primary: 240 100% 70%; /* Bright indigo matching shapes */
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 0 0% 8%;
+    --secondary: 0 0% 6%;
     --secondary-foreground: 0 0% 95%;
 
-    --muted: 0 0% 8%;
+    --muted: 0 0% 6%;
     --muted-foreground: 0 0% 60%;
 
-    --accent: 320 100% 70%; /* Bright rose */
+    --accent: 320 100% 70%; /* Bright rose matching shapes */
     --accent-foreground: 0 0% 100%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 0 0% 15%;
-    --input: 0 0% 15%;
+    --border: 0 0% 12%;
+    --input: 0 0% 12%;
     --ring: 240 100% 70%;
 
-    /* Enhanced gradients for the geometric theme */
+    /* Enhanced gradients matching the geometric shapes */
     --gradient-primary: linear-gradient(135deg, hsl(240 100% 70%), hsl(320 100% 70%), hsl(280 100% 70%));
     --gradient-accent: linear-gradient(180deg, hsl(240 100% 70% / 0.1), transparent);
     --shadow-elegant: 0 10px 40px -10px hsl(240 100% 70% / 0.3);
     --shadow-card: 0 2px 8px -2px hsl(0 0% 0% / 0.5);
+    
+    /* Additional geometric theme colors */
+    --indigo-glow: 0 0px 20px hsl(240 100% 70% / 0.3);
+    --rose-glow: 0 0px 20px hsl(320 100% 70% / 0.3);
+    --violet-glow: 0 0px 20px hsl(280 100% 70% / 0.3);
   }
 }
 
