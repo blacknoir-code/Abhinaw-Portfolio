@@ -83,16 +83,16 @@ const About = () => {
                 <Card 
                   className={`p-6 text-center hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br ${item.color} backdrop-blur-sm hover:${item.glowColor} group`}
                 >
-                  <div className="inline-flex p-3 rounded-full bg-white/10 group-hover:bg-white/20 transition-all duration-300 mb-4">
-                    <item.icon className="h-6 w-6 text-white group-hover:text-white/90" />
+                  <div className="inline-flex p-3 rounded-full bg-gray-900/10 group-hover:bg-gray-900/20 transition-all duration-300 mb-4">
+                    <item.icon className="h-6 w-6 text-gray-900 group-hover:text-gray-800" />
                   </div>
-                  <div className="text-3xl font-bold bg-gradient-to-r from-white to-white/80 bg-clip-text text-transparent mb-2">
+                  <div className="text-3xl font-bold text-gray-900 mb-2">
                     {item.value}
                   </div>
-                  <div className="font-semibold text-white mb-1">
+                  <div className="font-semibold text-gray-900 mb-1">
                     {item.label}
                   </div>
-                  <div className="text-sm text-white/80">
+                  <div className="text-sm text-gray-800">
                     {item.description}
                   </div>
                 </Card>

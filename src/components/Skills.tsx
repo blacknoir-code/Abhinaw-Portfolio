@@ -150,20 +150,20 @@ const Skills = () => {
                 custom={index + 1}
               >
                 <Card 
-                  className={`p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
+                  className={`p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-gray-200 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
                 >
                   <div className="flex items-center gap-3 mb-4">
                     <div className="p-2 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
                       <category.icon className="h-5 w-5 text-white" />
                     </div>
-                    <h3 className="font-bold text-lg text-white">{category.title}</h3>
+                    <h3 className="font-bold text-lg text-gray-900">{category.title}</h3>
                   </div>
                   <div className="flex flex-wrap gap-2">
                     {category.skills.map((skill, i) => (
                       <Badge 
                         key={i}
                         variant="outline"
-                            className="text-xs border-white/30 text-white hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
+                            className="text-xs border-gray-400 text-gray-800 hover:bg-gray-900/10 hover:border-indigo-500 hover:text-indigo-600 transition-all duration-300"
                       >
                         {skill}
                       </Badge>
