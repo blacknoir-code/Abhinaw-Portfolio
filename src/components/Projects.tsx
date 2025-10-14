@@ -120,29 +120,29 @@ const Projects = () => {
   };
 
   return (
-    <section id="projects" className="py-20 md:py-32 bg-[#030303] relative overflow-hidden">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-rose-500/[0.03] via-transparent to-violet-500/[0.03] blur-3xl" />
-      
-      <div className="container px-4 relative z-10">
-        <div className="max-w-6xl mx-auto">
-          <motion.div 
-            className="text-center mb-16"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUpVariants}
-            custom={0}
-          >
-            <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-rose-200 to-violet-200 bg-clip-text text-transparent">
-              Featured Projects
-            </h2>
-                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+        <section id="projects" className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+          {/* Background gradient */}
+          <div className="absolute inset-0 bg-gradient-to-br from-rose-500/[0.03] via-transparent to-violet-500/[0.03] blur-3xl" />
+
+          <div className="container px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="max-w-6xl mx-auto">
+              <motion.div
+                className="text-center mb-12 sm:mb-16"
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                variants={fadeUpVariants}
+                custom={0}
+              >
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 bg-gradient-to-r from-white via-rose-200 to-violet-200 bg-clip-text text-transparent">
+                  Featured Projects
+                </h2>
+                <p className="text-base sm:text-lg text-white/90 max-w-2xl mx-auto px-4">
                   Showcasing impactful products and solutions across diverse domains
                 </p>
-          </motion.div>
+              </motion.div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8">
             {projects.map((project, index) => (
               <motion.div
                 key={index}
@@ -152,88 +152,90 @@ const Projects = () => {
                 variants={fadeUpVariants}
                 custom={index + 1}
               >
-                <Card 
-                  className="p-0 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm group overflow-hidden hover:shadow-rose-glow"
-                >
-                  {project.image && (
-                    <div className="relative h-48 overflow-hidden">
-                      <img 
-                        src={project.image} 
-                        alt={project.title}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      />
-                    </div>
-                  )}
-                  
-                  <div className="p-6 md:p-8">
-                    <div className="flex items-start justify-between mb-4">
-                      <div className="flex-1">
-                        <div className="flex items-center gap-2 mb-2 flex-wrap">
-                          <h3 className="text-xl font-bold text-white group-hover:text-rose-300 transition-colors">
-                            {project.title}
-                          </h3>
-                          <div className="flex items-center gap-2">
-                            {project.link && (
-                              <a 
-                                href={project.link}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-white/60 hover:text-rose-300 transition-colors"
-                              >
-                                <ExternalLink className="h-4 w-4" />
-                              </a>
-                            )}
-                            {project.github && (
-                              <a 
-                                href={project.github}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="text-white/60 hover:text-violet-300 transition-colors"
-                              >
-                                <Github className="h-4 w-4" />
-                              </a>
-                            )}
-                          </div>
-                        </div>
-                        <p className="text-sm text-rose-300 font-medium mb-3">
-                          {project.category}
-                        </p>
-                      </div>
-                      {project.award && (
-                        <div className="flex items-center gap-1 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30">
-                          <Award className="h-4 w-4 text-amber-300" />
-                          <span className="text-xs font-medium text-amber-300">{project.award}</span>
+                    <Card
+                      className="p-0 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm group overflow-hidden hover:shadow-rose-glow"
+                    >
+                      {project.image && (
+                        <div className="relative h-40 sm:h-48 overflow-hidden">
+                          <img
+                            src={project.image}
+                            alt={project.title}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          />
                         </div>
                       )}
-                    </div>
 
-                        <p className="text-white mb-4 leading-relaxed">
+                      <div className="p-4 sm:p-6 md:p-8">
+                    <div className="flex items-start justify-between mb-4">
+                      <div className="flex-1">
+                        <div className="flex items-start justify-between mb-3 sm:mb-4">
+                          <div className="flex-1 min-w-0">
+                            <div className="flex items-center gap-2 mb-1 sm:mb-2 flex-wrap">
+                              <h3 className="text-lg sm:text-xl font-bold text-white group-hover:text-rose-300 transition-colors">
+                                {project.title}
+                              </h3>
+                              <div className="flex items-center gap-2">
+                                {project.link && (
+                                  <a
+                                    href={project.link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-white/60 hover:text-rose-300 transition-colors"
+                                  >
+                                    <ExternalLink className="h-3 w-3 sm:h-4 sm:w-4" />
+                                  </a>
+                                )}
+                                {project.github && (
+                                  <a
+                                    href={project.github}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className="text-white/60 hover:text-violet-300 transition-colors"
+                                  >
+                                    <Github className="h-3 w-3 sm:h-4 sm:w-4" />
+                                  </a>
+                                )}
+                              </div>
+                            </div>
+                            <p className="text-xs sm:text-sm text-rose-300 font-medium mb-2 sm:mb-3">
+                              {project.category}
+                            </p>
+                          </div>
+                          {project.award && (
+                            <div className="flex items-center gap-1 px-2 sm:px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 flex-shrink-0 ml-2">
+                              <Award className="h-3 w-3 sm:h-4 sm:w-4 text-amber-300" />
+                              <span className="text-xs font-medium text-amber-300">{project.award}</span>
+                            </div>
+                          )}
+                        </div>
+
+                        <p className="text-white mb-3 sm:mb-4 leading-relaxed text-sm sm:text-base">
                           {project.description}
                         </p>
 
-                    <div className="space-y-2 mb-4">
-                      <p className="text-sm font-semibold text-white">Key Impact:</p>
-                      <ul className="space-y-1">
+                        <div className="space-y-2 mb-3 sm:mb-4">
+                          <p className="text-xs sm:text-sm font-semibold text-white">Key Impact:</p>
+                          <ul className="space-y-1">
                             {project.impact.map((item, i) => (
-                              <li key={i} className="flex items-start gap-2 text-sm text-white">
+                              <li key={i} className="flex items-start gap-2 text-xs sm:text-sm text-white">
                                 <span className="inline-block w-1 h-1 rounded-full bg-rose-400 mt-1.5 flex-shrink-0" />
                                 <span>{item}</span>
                               </li>
                             ))}
-                      </ul>
-                    </div>
+                          </ul>
+                        </div>
 
-                    <div className="flex flex-wrap gap-2">
-                      {project.tags.map((tag, i) => (
-                        <Badge 
-                          key={i}
-                          variant="outline"
-                              className="border-white/30 text-white hover:bg-white/10 hover:border-rose-400/50 hover:text-rose-300 transition-all duration-300"
-                        >
-                          {tag}
-                        </Badge>
-                      ))}
-                    </div>
+                        <div className="flex flex-wrap gap-1.5 sm:gap-2">
+                          {project.tags.map((tag, i) => (
+                            <Badge
+                              key={i}
+                              variant="outline"
+                              className="border-white/30 text-white hover:bg-white/10 hover:border-rose-400/50 hover:text-rose-300 transition-all duration-300 text-xs"
+                            >
+                              {tag}
+                            </Badge>
+                          ))}
+                        </div>
                   </div>
                 </Card>
               </motion.div>

@@ -117,29 +117,29 @@ const Skills = () => {
   };
 
   return (
-    <section id="skills" className="py-20 md:py-32 bg-[#030303] relative overflow-hidden">
-      {/* Background gradient */}
-      <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/[0.03] via-transparent to-indigo-500/[0.03] blur-3xl" />
-      
-      <div className="container px-4 relative z-10">
-        <div className="max-w-6xl mx-auto">
-          <motion.div 
-            className="text-center mb-16"
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true }}
-            variants={fadeUpVariants}
-            custom={0}
-          >
-            <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
-              Skills & Expertise
-            </h2>
-                <p className="text-lg text-white/90 max-w-2xl mx-auto">
+        <section id="skills" className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+          {/* Background gradient */}
+          <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/[0.03] via-transparent to-indigo-500/[0.03] blur-3xl" />
+
+          <div className="container px-4 sm:px-6 lg:px-8 relative z-10">
+            <div className="max-w-6xl mx-auto">
+              <motion.div
+                className="text-center mb-12 sm:mb-16"
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                variants={fadeUpVariants}
+                custom={0}
+              >
+                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 bg-gradient-to-r from-white via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
+                  Skills & Expertise
+                </h2>
+                <p className="text-base sm:text-lg text-white/90 max-w-2xl mx-auto px-4">
                   A comprehensive toolkit spanning product, technology, and business strategy
                 </p>
-          </motion.div>
+              </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
             {skillCategories.map((category, index) => (
               <motion.div
                 key={index}
@@ -149,27 +149,27 @@ const Skills = () => {
                 variants={fadeUpVariants}
                 custom={index + 1}
               >
-                <Card 
-                  className={`p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-gray-200 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
-                >
-                  <div className="flex items-center gap-3 mb-4">
-                    <div className="p-2 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
-                      <category.icon className="h-5 w-5 text-white" />
-                    </div>
-                    <h3 className="font-bold text-lg text-gray-900">{category.title}</h3>
-                  </div>
-                  <div className="flex flex-wrap gap-2">
-                    {category.skills.map((skill, i) => (
-                      <Badge 
-                        key={i}
-                        variant="outline"
+                    <Card 
+                      className={`p-4 sm:p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-gray-200 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
+                    >
+                      <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
+                        <div className="p-1.5 sm:p-2 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300 flex-shrink-0">
+                          <category.icon className="h-4 w-4 sm:h-5 sm:w-5 text-white" />
+                        </div>
+                        <h3 className="font-bold text-base sm:text-lg text-gray-900">{category.title}</h3>
+                      </div>
+                      <div className="flex flex-wrap gap-1.5 sm:gap-2">
+                        {category.skills.map((skill, i) => (
+                          <Badge 
+                            key={i}
+                            variant="outline"
                             className="text-xs border-gray-400 text-gray-800 hover:bg-gray-900/10 hover:border-indigo-500 hover:text-indigo-600 transition-all duration-300"
-                      >
-                        {skill}
-                      </Badge>
-                    ))}
-                  </div>
-                </Card>
+                          >
+                            {skill}
+                          </Badge>
+                        ))}
+                      </div>
+                    </Card>
               </motion.div>
             ))}
           </div>
