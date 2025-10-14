@@ -166,8 +166,6 @@ const Projects = () => {
                       )}
 
                       <div className="p-4 sm:p-6 md:p-8">
-                    <div className="flex items-start justify-between mb-4">
-                      <div className="flex-1">
                         <div className="flex items-start justify-between mb-3 sm:mb-4">
                           <div className="flex-1 min-w-0">
                             <div className="flex items-center gap-2 mb-1 sm:mb-2 flex-wrap">
