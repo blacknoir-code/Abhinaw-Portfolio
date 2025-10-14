@@ -43,10 +43,6 @@ const About = () => {
     visible: { 
       opacity: 1, 
       y: 0,
-      transition: {
-        duration: 0.8,
-        ease: "easeOut",
-      },
     },
   };
 
@@ -63,7 +59,7 @@ const About = () => {
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUpVariants}
-            transition={{ delay: 0 }}
+            transition={{ duration: 0.8, ease: "easeOut" }}
           >
             <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-indigo-200 to-rose-200 bg-clip-text text-transparent">
               About Me
@@ -82,7 +78,7 @@ const About = () => {
                 whileInView="visible"
                 viewport={{ once: true }}
                 variants={fadeUpVariants}
-                transition={{ delay: (index + 1) * 0.1 }}
+                transition={{ duration: 0.8, ease: "easeOut", delay: (index + 1) * 0.1 }}
               >
                 <Card 
                   className={`p-6 text-center hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br ${item.color} backdrop-blur-sm hover:${item.glowColor} group`}
@@ -110,7 +106,7 @@ const About = () => {
             whileInView="visible"
             viewport={{ once: true }}
             variants={fadeUpVariants}
-            transition={{ delay: 0.5 }}
+            transition={{ duration: 0.8, ease: "easeOut", delay: 0.5 }}
           >
             <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm">
               <div className="prose prose-lg max-w-none">
