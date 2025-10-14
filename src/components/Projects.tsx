@@ -236,14 +236,14 @@ const Projects = () => {
                             </Badge>
                           ))}
                         </div>
-                  </div>
-                </Card>
-              </motion.div>
-            ))}
+                      </div>
+                    </Card>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
           </div>
-        </div>
-      </div>
-    </section>
+        </section>
   );
 };
 

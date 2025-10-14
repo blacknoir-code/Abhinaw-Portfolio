@@ -37,7 +37,6 @@ const Navigation = () => {
               <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-sm">AA</span>
               </div>
-              <span className="text-white font-semibold">Abhinaw Anand</span>
             </Link>
 
             {/* Navigation Links */}
@@ -70,7 +69,6 @@ const Navigation = () => {
               <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
                 <span className="text-white font-bold text-sm">AA</span>
               </div>
-              <span className="text-white font-semibold">Abhinaw Anand</span>
             </Link>
 
             {/* Mobile Menu Button */}
