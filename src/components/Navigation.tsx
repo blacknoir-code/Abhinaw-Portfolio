@@ -37,7 +37,7 @@ const Navigation = () => {
       <nav 
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled 
-            ? "bg-background/80 backdrop-blur-lg shadow-card border-b border-border/50" 
+            ? "bg-[#030303]/80 backdrop-blur-lg shadow-lg border-b border-white/10" 
             : "bg-transparent"
         }`}
       >
@@ -50,7 +50,7 @@ const Navigation = () => {
                 e.preventDefault();
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
-              className="text-xl md:text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent hover:opacity-80 transition-opacity"
+              className="text-xl md:text-2xl font-bold bg-gradient-to-r from-indigo-400 via-white to-rose-400 bg-clip-text text-transparent hover:opacity-80 transition-opacity"
             >
               Abhinaw Anand
             </a>
@@ -65,15 +65,15 @@ const Navigation = () => {
                     e.preventDefault();
                     scrollToSection(link.href);
                   }}
-                  className="text-sm font-medium text-foreground/80 hover:text-primary transition-colors relative group"
+                  className="text-sm font-medium text-white/80 hover:text-indigo-300 transition-colors relative group"
                 >
                   {link.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-300" />
+                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-400 group-hover:w-full transition-all duration-300" />
                 </a>
               ))}
               <Button
                 onClick={() => scrollToSection("#contact")}
-                className="bg-gradient-primary hover:shadow-elegant transition-all duration-300"
+                className="bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25"
               >
                 Let's Talk
               </Button>
@@ -82,7 +82,7 @@ const Navigation = () => {
             {/* Mobile Menu Button */}
             <button
               onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 text-foreground hover:text-primary transition-colors"
+              className="md:hidden p-2 text-white/80 hover:text-indigo-300 transition-colors"
             >
               {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </button>
@@ -94,7 +94,7 @@ const Navigation = () => {
       {isMobileMenuOpen && (
         <div className="fixed inset-0 z-40 md:hidden">
           <div 
-            className="absolute inset-0 bg-background/95 backdrop-blur-lg"
+            className="absolute inset-0 bg-[#030303]/95 backdrop-blur-lg"
             onClick={() => setIsMobileMenuOpen(false)}
           />
           <div className="relative h-full flex flex-col items-center justify-center gap-8 px-4">
@@ -106,7 +106,7 @@ const Navigation = () => {
                   e.preventDefault();
                   scrollToSection(link.href);
                 }}
-                className="text-2xl font-semibold text-foreground hover:text-primary transition-colors animate-fade-in"
+                className="text-2xl font-semibold text-white hover:text-indigo-300 transition-colors animate-fade-in"
                 style={{ animationDelay: `${index * 0.1}s` }}
               >
                 {link.label}
@@ -118,7 +118,7 @@ const Navigation = () => {
                 setIsMobileMenuOpen(false);
               }}
               size="lg"
-              className="bg-gradient-primary hover:shadow-elegant transition-all duration-300 animate-fade-in"
+              className="bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 animate-fade-in"
               style={{ animationDelay: `${navLinks.length * 0.1}s` }}
             >
               Let's Talk
