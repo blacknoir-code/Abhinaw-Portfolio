@@ -153,7 +153,7 @@ const Projects = () => {
                 custom={index + 1}
               >
                 <Card 
-                  className="p-0 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm group overflow-hidden hover:shadow-rose-glow"
+                  className="p-0 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm group overflow-hidden hover:shadow-rose-glow"
                 >
                   {project.image && (
                     <div className="relative h-48 overflow-hidden">

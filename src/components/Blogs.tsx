@@ -108,7 +108,7 @@ const Blogs = () => {
                 custom={index + 1}
               >
                 <Card 
-                  className="overflow-hidden hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm group hover:shadow-amber-glow"
+                  className="overflow-hidden hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm group hover:shadow-amber-glow"
                 >
                   <div className="relative h-48 overflow-hidden">
                     <img 

@@ -47,7 +47,7 @@ const Contact = () => {
             variants={fadeUpVariants}
             custom={1}
           >
-            <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm">
+            <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm">
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                 {/* Email */}
                 <a

@@ -109,7 +109,7 @@ const Experience = () => {
       }}
     >
       <Card 
-        className="p-6 md:p-8 hover:shadow-elegant transition-all duration-300 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm hover:-translate-y-1 overflow-hidden group"
+        className="p-6 md:p-8 hover:shadow-elegant transition-all duration-300 border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm hover:-translate-y-1 overflow-hidden group"
       >
         <div className="flex flex-col md:flex-row gap-6">
           {/* Image */}
@@ -206,7 +206,7 @@ const Experience = () => {
           </motion.div>
 
           <Tabs defaultValue="entrepreneurial" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 mb-8 bg-white/5 border-white/10 backdrop-blur-sm">
+            <TabsList className="grid w-full grid-cols-3 mb-8 bg-[#0a0a0a]/80 border-white/10 backdrop-blur-sm">
               <TabsTrigger 
                 value="entrepreneurial"
                 className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-indigo-500/20 data-[state=active]:to-violet-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"

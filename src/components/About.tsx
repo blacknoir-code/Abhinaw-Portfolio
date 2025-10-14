@@ -108,7 +108,7 @@ const About = () => {
             variants={fadeUpVariants}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.5 }}
           >
-            <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm">
+            <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm">
               <div className="prose prose-lg max-w-none">
                 <p className="text-lg text-white leading-relaxed mb-6">
                   I'm a <span className="font-semibold text-indigo-300">Product Manager</span> passionate about building 

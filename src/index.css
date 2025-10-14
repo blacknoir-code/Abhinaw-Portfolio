@@ -104,3 +104,43 @@ All colors MUST be HSL.
     @apply dark;
   }
 }
+
+/* Custom utility classes for adaptive text colors */
+@layer utilities {
+  /* Text colors for dark backgrounds (default) */
+  .text-on-dark {
+    @apply text-white;
+  }
+  
+  .text-on-dark-muted {
+    @apply text-white/80;
+  }
+  
+  .text-on-dark-subtle {
+    @apply text-white/60;
+  }
+  
+  /* Text colors for light/semi-transparent backgrounds */
+  .text-on-light {
+    @apply text-gray-900;
+  }
+  
+  .text-on-light-muted {
+    @apply text-gray-700;
+  }
+  
+  .text-on-light-subtle {
+    @apply text-gray-600;
+  }
+  
+  /* Adaptive text that works on semi-transparent backgrounds */
+  .text-adaptive {
+    @apply text-white;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.5);
+  }
+  
+  .text-adaptive-muted {
+    @apply text-white/90;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  }
+}
