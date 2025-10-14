@@ -31,21 +31,14 @@ const Navigation = () => {
       {/* Desktop Navigation */}
       <nav className="hidden lg:flex fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-md border-b border-white/10">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between h-16">
-            {/* Logo */}
-            <Link to="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">AA</span>
-              </div>
-            </Link>
-
+          <div className="flex items-center justify-center h-16">
             {/* Navigation Links */}
-            <div className="flex items-center gap-1">
+            <div className="flex items-center gap-3">
               {navItems.map((item) => (
                 <Link
                   key={item.path}
                   to={item.path}
-                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+                  className={`flex items-center gap-2 px-4 py-2.5 rounded-lg text-sm font-medium transition-all duration-300 ${
                     isActive(item.path)
                       ? "bg-gradient-to-r from-indigo-500/20 to-rose-500/20 text-white border border-indigo-500/30"
                       : "text-white/70 hover:text-white hover:bg-white/10"
@@ -63,14 +56,7 @@ const Navigation = () => {
       {/* Mobile Navigation */}
       <nav className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-md border-b border-white/10">
         <div className="container mx-auto px-4">
-          <div className="flex items-center justify-between h-16">
-            {/* Logo */}
-            <Link to="/" className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
-                <span className="text-white font-bold text-sm">AA</span>
-              </div>
-            </Link>
-
+          <div className="flex items-center justify-center h-16">
             {/* Mobile Menu Button */}
             <Button
               variant="ghost"
@@ -94,7 +80,7 @@ const Navigation = () => {
               className="bg-[#030303]/95 backdrop-blur-md border-t border-white/10"
             >
               <div className="container mx-auto px-4 py-4">
-                <div className="grid grid-cols-2 gap-2">
+                <div className="grid grid-cols-2 gap-3">
                   {navItems.map((item) => (
                     <Link
                       key={item.path}
