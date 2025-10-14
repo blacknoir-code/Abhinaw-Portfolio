@@ -2,6 +2,7 @@ import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Building2, Rocket, TrendingUp, Target, Award, Users } from "lucide-react";
+import { motion } from "framer-motion";
 
 const Experience = () => {
   const entrepreneurial = [
@@ -89,88 +90,141 @@ const Experience = () => {
   ];
 
   const renderExperienceCard = (exp: any, index: number) => (
-    <Card 
+    <motion.div
       key={index}
-      className="p-6 md:p-8 hover:shadow-elegant transition-all duration-300 border-border/50 bg-card/50 backdrop-blur-sm animate-fade-in overflow-hidden"
-      style={{ animationDelay: `${index * 0.1}s` }}
+      initial="hidden"
+      whileInView="visible"
+      viewport={{ once: true }}
+      variants={{
+        hidden: { opacity: 0, y: 30 },
+        visible: {
+          opacity: 1,
+          y: 0,
+          transition: {
+            duration: 0.8,
+            delay: index * 0.1,
+            ease: [0.25, 0.4, 0.25, 1],
+          },
+        },
+      }}
     >
-      <div className="flex flex-col md:flex-row gap-6">
-        {/* Image */}
-        {exp.image && (
-          <div className="flex-shrink-0">
-            <img 
-              src={exp.image} 
-              alt={exp.company}
-              className="w-full md:w-48 h-48 object-cover rounded-lg"
-            />
-          </div>
-        )}
-
-        {/* Content */}
-        <div className="flex-1 space-y-4">
-          <div className="flex items-start gap-4">
+      <Card 
+        className="p-6 md:p-8 hover:shadow-elegant transition-all duration-300 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm hover:-translate-y-1 overflow-hidden group"
+      >
+        <div className="flex flex-col md:flex-row gap-6">
+          {/* Image */}
+          {exp.image && (
             <div className="flex-shrink-0">
-              <div className="inline-flex p-4 rounded-2xl bg-gradient-primary">
-                <exp.icon className="h-6 w-6 text-white" />
+              <img 
+                src={exp.image} 
+                alt={exp.company}
+                className="w-full md:w-48 h-48 object-cover rounded-lg group-hover:scale-105 transition-transform duration-300"
+              />
+            </div>
+          )}
+
+          {/* Content */}
+          <div className="flex-1 space-y-4">
+            <div className="flex items-start gap-4">
+              <div className="flex-shrink-0">
+                <div className="inline-flex p-4 rounded-2xl bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
+                  <exp.icon className="h-6 w-6 text-white" />
+                </div>
+              </div>
+              
+              <div className="flex-1">
+                <h3 className="text-2xl font-bold text-white mb-2">{exp.company}</h3>
+                <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-white/60 mb-2">
+                  <span className="font-semibold text-indigo-300">{exp.role}</span>
+                  <span className="hidden sm:inline">•</span>
+                  <span className="text-sm">{exp.period}</span>
+                </div>
+                <p className="text-sm text-white/70 italic">
+                  {exp.description}
+                </p>
               </div>
             </div>
-            
-            <div className="flex-1">
-              <h3 className="text-2xl font-bold text-foreground mb-2">{exp.company}</h3>
-              <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-muted-foreground mb-2">
-                <span className="font-semibold text-primary">{exp.role}</span>
-                <span className="hidden sm:inline">•</span>
-                <span className="text-sm">{exp.period}</span>
-              </div>
-              <p className="text-sm text-muted-foreground italic">
-                {exp.description}
-              </p>
+
+            {/* Achievements */}
+            <ul className="space-y-2">
+              {exp.achievements.map((achievement: string, i: number) => (
+                <li key={i} className="flex items-start gap-3 text-white/80">
+                  <span className="inline-block w-1.5 h-1.5 rounded-full bg-indigo-400 mt-2 flex-shrink-0" />
+                  <span className="text-sm leading-relaxed">{achievement}</span>
+                </li>
+              ))}
+            </ul>
+
+            {/* Skills */}
+            <div className="flex flex-wrap gap-2 pt-2">
+              {exp.skills.map((skill: string, i: number) => (
+                <Badge 
+                  key={i} 
+                  variant="outline"
+                  className="border-white/20 text-white/80 hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
+                >
+                  {skill}
+                </Badge>
+              ))}
             </div>
-          </div>
-
-          {/* Achievements */}
-          <ul className="space-y-2">
-            {exp.achievements.map((achievement: string, i: number) => (
-              <li key={i} className="flex items-start gap-3 text-foreground">
-                <span className="inline-block w-1.5 h-1.5 rounded-full bg-primary mt-2 flex-shrink-0" />
-                <span className="text-sm leading-relaxed">{achievement}</span>
-              </li>
-            ))}
-          </ul>
-
-          {/* Skills */}
-          <div className="flex flex-wrap gap-2 pt-2">
-            {exp.skills.map((skill: string, i: number) => (
-              <Badge 
-                key={i} 
-                variant="outline"
-                className="border-primary/30 text-primary hover:bg-primary/10"
-              >
-                {skill}
-              </Badge>
-            ))}
           </div>
         </div>
-      </div>
-    </Card>
+      </Card>
+    </motion.div>
   );
 
   return (
-    <section id="experience" className="py-20 md:py-32 bg-background">
-      <div className="container px-4">
+    <section id="experience" className="py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-amber-500/[0.03] via-transparent to-cyan-500/[0.03] blur-3xl" />
+      
+      <div className="container px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">Experience</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <motion.div 
+            className="text-center mb-16"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={{
+              hidden: { opacity: 0, y: 30 },
+              visible: {
+                opacity: 1,
+                y: 0,
+                transition: {
+                  duration: 0.8,
+                  ease: "easeOut",
+                },
+              },
+            }}
+          >
+            <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-amber-200 to-cyan-200 bg-clip-text text-transparent">
+              Experience
+            </h2>
+            <p className="text-lg text-white/60 max-w-2xl mx-auto">
               Driving impact through strategic product development and data-driven execution
             </p>
-          </div>
+          </motion.div>
 
           <Tabs defaultValue="entrepreneurial" className="w-full">
-            <TabsList className="grid w-full grid-cols-3 mb-8">
-              <TabsTrigger value="entrepreneurial">Entrepreneurial</TabsTrigger>
-              <TabsTrigger value="internships">Internships</TabsTrigger>
-              <TabsTrigger value="leadership">Leadership</TabsTrigger>
+            <TabsList className="grid w-full grid-cols-3 mb-8 bg-white/5 border-white/10 backdrop-blur-sm">
+              <TabsTrigger 
+                value="entrepreneurial"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-indigo-500/20 data-[state=active]:to-violet-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+              >
+                Entrepreneurial
+              </TabsTrigger>
+              <TabsTrigger 
+                value="internships"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-rose-500/20 data-[state=active]:to-amber-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+              >
+                Internships
+              </TabsTrigger>
+              <TabsTrigger 
+                value="leadership"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-cyan-500/20 data-[state=active]:to-indigo-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+              >
+                Leadership
+              </TabsTrigger>
             </TabsList>
 
             <TabsContent value="entrepreneurial" className="space-y-8">

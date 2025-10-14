@@ -1,12 +1,15 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Brain, Code, TrendingUp, Users, Database, Rocket } from "lucide-react";
+import { motion } from "framer-motion";
 
 const Skills = () => {
   const skillCategories = [
     {
       title: "Product Management",
       icon: Rocket,
+      color: "from-indigo-500/20 to-violet-500/20",
+      glowColor: "shadow-indigo-glow",
       skills: [
         "Product Strategy",
         "Roadmap Planning",
@@ -21,6 +24,8 @@ const Skills = () => {
     {
       title: "Technical Skills",
       icon: Code,
+      color: "from-rose-500/20 to-amber-500/20",
+      glowColor: "shadow-rose-glow",
       skills: [
         "Python",
         "SQL",
@@ -35,6 +40,8 @@ const Skills = () => {
     {
       title: "Growth & Strategy",
       icon: TrendingUp,
+      color: "from-violet-500/20 to-cyan-500/20",
+      glowColor: "shadow-violet-glow",
       skills: [
         "Growth Hacking",
         "Conversion Optimization",
@@ -49,6 +56,8 @@ const Skills = () => {
     {
       title: "Leadership & Collaboration",
       icon: Users,
+      color: "from-cyan-500/20 to-indigo-500/20",
+      glowColor: "shadow-cyan-500/25",
       skills: [
         "Cross-functional Leadership",
         "Stakeholder Management",
@@ -63,6 +72,8 @@ const Skills = () => {
     {
       title: "Data & Analytics",
       icon: Database,
+      color: "from-amber-500/20 to-rose-500/20",
+      glowColor: "shadow-amber-500/25",
       skills: [
         "Data Modeling",
         "Statistical Analysis",
@@ -77,6 +88,8 @@ const Skills = () => {
     {
       title: "AI & Innovation",
       icon: Brain,
+      color: "from-rose-500/20 to-violet-500/20",
+      glowColor: "shadow-rose-glow",
       skills: [
         "LLM Integration",
         "Voice AI",
@@ -90,42 +103,74 @@ const Skills = () => {
     }
   ];
 
+  const fadeUpVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: (i: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.8,
+        delay: i * 0.1,
+        ease: "easeOut",
+      },
+    }),
+  };
+
   return (
-    <section id="skills" className="py-20 md:py-32 bg-gradient-accent">
-      <div className="container px-4">
+    <section id="skills" className="py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/[0.03] via-transparent to-indigo-500/[0.03] blur-3xl" />
+      
+      <div className="container px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">Skills & Expertise</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <motion.div 
+            className="text-center mb-16"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUpVariants}
+            custom={0}
+          >
+            <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
+              Skills & Expertise
+            </h2>
+            <p className="text-lg text-white/60 max-w-2xl mx-auto">
               A comprehensive toolkit spanning product, technology, and business strategy
             </p>
-          </div>
+          </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {skillCategories.map((category, index) => (
-              <Card 
+              <motion.div
                 key={index}
-                className="p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-1 border-border/50 bg-card/50 backdrop-blur-sm animate-scale-in"
-                style={{ animationDelay: `${index * 0.1}s` }}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                variants={fadeUpVariants}
+                custom={index + 1}
               >
-                <div className="flex items-center gap-3 mb-4">
-                  <div className="p-2 rounded-lg bg-gradient-primary">
-                    <category.icon className="h-5 w-5 text-white" />
+                <Card 
+                  className={`p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
+                >
+                  <div className="flex items-center gap-3 mb-4">
+                    <div className="p-2 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
+                      <category.icon className="h-5 w-5 text-white" />
+                    </div>
+                    <h3 className="font-bold text-lg text-white">{category.title}</h3>
                   </div>
-                  <h3 className="font-bold text-lg text-foreground">{category.title}</h3>
-                </div>
-                <div className="flex flex-wrap gap-2">
-                  {category.skills.map((skill, i) => (
-                    <Badge 
-                      key={i}
-                      variant="secondary"
-                      className="text-xs hover:bg-primary/10 hover:text-primary transition-colors"
-                    >
-                      {skill}
-                    </Badge>
-                  ))}
-                </div>
-              </Card>
+                  <div className="flex flex-wrap gap-2">
+                    {category.skills.map((skill, i) => (
+                      <Badge 
+                        key={i}
+                        variant="outline"
+                        className="text-xs border-white/20 text-white/80 hover:bg-white/10 hover:border-indigo-400/50 hover:text-indigo-300 transition-all duration-300"
+                      >
+                        {skill}
+                      </Badge>
+                    ))}
+                  </div>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>

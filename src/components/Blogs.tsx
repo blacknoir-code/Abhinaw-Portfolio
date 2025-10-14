@@ -1,6 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { ExternalLink, Calendar } from "lucide-react";
+import { motion } from "framer-motion";
 
 const Blogs = () => {
   const blogs = [
@@ -60,71 +61,103 @@ const Blogs = () => {
     }
   ];
 
+  const fadeUpVariants = {
+    hidden: { opacity: 0, y: 30 },
+    visible: (i: number) => ({
+      opacity: 1,
+      y: 0,
+      transition: {
+        duration: 0.8,
+        delay: i * 0.1,
+        ease: "easeOut",
+      },
+    }),
+  };
+
   return (
-    <section id="blogs" className="py-20 md:py-32 bg-secondary/30">
-      <div className="container px-4">
+    <section id="blogs" className="py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-amber-500/[0.03] via-transparent to-rose-500/[0.03] blur-3xl" />
+      
+      <div className="container px-4 relative z-10">
         <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-16 animate-fade-in">
-            <h2 className="text-3xl md:text-5xl font-bold mb-4">Blog & Insights</h2>
-            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+          <motion.div 
+            className="text-center mb-16"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUpVariants}
+            custom={0}
+          >
+            <h2 className="text-3xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-amber-200 to-rose-200 bg-clip-text text-transparent">
+              Blog & Insights
+            </h2>
+            <p className="text-lg text-white/60 max-w-2xl mx-auto">
               Sharing thoughts on product management, technology, and building impactful solutions
             </p>
-          </div>
+          </motion.div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             {blogs.map((blog, index) => (
-              <Card 
+              <motion.div
                 key={index}
-                className="overflow-hidden hover:shadow-elegant transition-all duration-300 hover:-translate-y-1 border-border/50 bg-card/50 backdrop-blur-sm animate-fade-in group"
-                style={{ animationDelay: `${index * 0.1}s` }}
+                initial="hidden"
+                whileInView="visible"
+                viewport={{ once: true }}
+                variants={fadeUpVariants}
+                custom={index + 1}
               >
-                <div className="relative h-48 overflow-hidden">
-                  <img 
-                    src={blog.image} 
-                    alt={blog.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
+                <Card 
+                  className="overflow-hidden hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm group hover:shadow-amber-glow"
+                >
+                  <div className="relative h-48 overflow-hidden">
+                    <img 
+                      src={blog.image} 
+                      alt={blog.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
 
-                <div className="p-6">
-                  <div className="flex items-center gap-4 text-sm text-muted-foreground mb-3">
-                    <div className="flex items-center gap-1">
-                      <Calendar className="h-4 w-4" />
-                      <span>{blog.date}</span>
+                  <div className="p-6">
+                    <div className="flex items-center gap-4 text-sm text-white/60 mb-3">
+                      <div className="flex items-center gap-1">
+                        <Calendar className="h-4 w-4" />
+                        <span>{blog.date}</span>
+                      </div>
+                      <span>•</span>
+                      <span>{blog.readTime}</span>
                     </div>
-                    <span>•</span>
-                    <span>{blog.readTime}</span>
+
+                    <h3 className="text-xl font-bold text-white mb-3 group-hover:text-amber-300 transition-colors line-clamp-2">
+                      {blog.title}
+                    </h3>
+
+                    <p className="text-white/70 text-sm mb-4 line-clamp-3 leading-relaxed">
+                      {blog.description}
+                    </p>
+
+                    <div className="flex flex-wrap gap-2 mb-4">
+                      {blog.tags.map((tag, i) => (
+                        <Badge 
+                          key={i}
+                          variant="outline"
+                          className="border-white/20 text-white/80 hover:bg-white/10 hover:border-amber-400/50 hover:text-amber-300 text-xs transition-all duration-300"
+                        >
+                          {tag}
+                        </Badge>
+                      ))}
+                    </div>
+
+                    <a 
+                      href={blog.link}
+                      className="inline-flex items-center gap-2 text-amber-300 hover:text-amber-200 transition-colors text-sm font-medium"
+                    >
+                      Read More
+                      <ExternalLink className="h-4 w-4" />
+                    </a>
                   </div>
-
-                  <h3 className="text-xl font-bold text-foreground mb-3 group-hover:text-primary transition-colors line-clamp-2">
-                    {blog.title}
-                  </h3>
-
-                  <p className="text-foreground/80 text-sm mb-4 line-clamp-3 leading-relaxed">
-                    {blog.description}
-                  </p>
-
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {blog.tags.map((tag, i) => (
-                      <Badge 
-                        key={i}
-                        variant="outline"
-                        className="border-primary/30 text-primary hover:bg-primary/10 text-xs"
-                      >
-                        {tag}
-                      </Badge>
-                    ))}
-                  </div>
-
-                  <a 
-                    href={blog.link}
-                    className="inline-flex items-center gap-2 text-primary hover:text-primary/80 transition-colors text-sm font-medium"
-                  >
-                    Read More
-                    <ExternalLink className="h-4 w-4" />
-                  </a>
-                </div>
-              </Card>
+                </Card>
+              </motion.div>
             ))}
           </div>
         </div>
