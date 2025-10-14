@@ -261,7 +261,7 @@ const Hero = () => {
                     {/* Photo container with modern frame */}
                     <div className="relative overflow-hidden rounded-2xl border-2 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm p-2">
                       <img 
-                        src="/profile-placeholder.svg" 
+                        src="/profile.jpg" 
                         alt="Abhinaw Anand" 
                         className="relative w-64 h-80 md:w-80 md:h-96 lg:w-96 lg:h-[28rem] object-cover rounded-xl shadow-2xl"
                       />
