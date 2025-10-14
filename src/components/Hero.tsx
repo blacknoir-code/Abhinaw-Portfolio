@@ -1,6 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight, Github, Linkedin, Mail, Circle } from "lucide-react";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 
 // ElegantShape component from the geometric hero
 function ElegantShape({
@@ -187,22 +188,24 @@ const Hero = () => {
                     animate="visible"
                     className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start items-center mb-6 sm:mb-8"
                   >
-                    <Button 
-                      size="lg" 
-                      className="group w-full sm:w-auto bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 text-sm sm:text-base"
-                      onClick={() => document.getElementById('experience')?.scrollIntoView({ behavior: 'smooth' })}
-                    >
-                      View My Work
-                      <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
-                    </Button>
-                    <Button 
-                      size="lg" 
-                      variant="outline"
-                      className="w-full sm:w-auto border-white/30 hover:bg-white/10 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
-                      onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
-                    >
-                      Get In Touch
-                    </Button>
+                    <Link to="/experience">
+                      <Button 
+                        size="lg" 
+                        className="group w-full sm:w-auto bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 text-sm sm:text-base"
+                      >
+                        View My Work
+                        <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
+                      </Button>
+                    </Link>
+                    <Link to="/contact">
+                      <Button 
+                        size="lg" 
+                        variant="outline"
+                        className="w-full sm:w-auto border-white/30 hover:bg-white/10 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
+                      >
+                        Get In Touch
+                      </Button>
+                    </Link>
                   </motion.div>
 
                   {/* Social Links */}

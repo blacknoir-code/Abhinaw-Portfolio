@@ -1,138 +1,126 @@
-import { useState, useEffect } from "react";
+import { useState } from "react";
+import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Home, User, GraduationCap, Briefcase, FolderOpen, Code, BookOpen, Mail } from "lucide-react";
+import { motion, AnimatePresence } from "framer-motion";
 
 const Navigation = () => {
-  const [isScrolled, setIsScrolled] = useState(false);
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const [isOpen, setIsOpen] = useState(false);
+  const location = useLocation();
 
-  useEffect(() => {
-    const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
-    };
-    window.addEventListener("scroll", handleScroll);
-    return () => window.removeEventListener("scroll", handleScroll);
-  }, []);
-
-  const navLinks = [
-    { label: "About", href: "#about" },
-    { label: "Education", href: "#education" },
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Skills", href: "#skills" },
-    { label: "Blogs", href: "#blogs" },
-    { label: "Contact", href: "#contact" }
+  const navItems = [
+    { path: "/", label: "Home", icon: Home },
+    { path: "/about", label: "About", icon: User },
+    { path: "/education", label: "Education", icon: GraduationCap },
+    { path: "/experience", label: "Experience", icon: Briefcase },
+    { path: "/projects", label: "Projects", icon: FolderOpen },
+    { path: "/skills", label: "Skills", icon: Code },
+    { path: "/blogs", label: "Blogs", icon: BookOpen },
+    { path: "/contact", label: "Contact", icon: Mail },
   ];
 
-  const scrollToSection = (href: string) => {
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-      setIsMobileMenuOpen(false);
+  const isActive = (path: string) => {
+    if (path === "/") {
+      return location.pathname === "/";
     }
+    return location.pathname.startsWith(path);
   };
 
   return (
     <>
-      <nav 
-        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isScrolled 
-            ? "bg-[#030303]/80 backdrop-blur-lg shadow-lg border-b border-white/10" 
-            : "bg-transparent"
-        }`}
-      >
-        <div className="container px-4">
-          <div className="flex items-center justify-between h-16 md:h-20">
+      {/* Desktop Navigation */}
+      <nav className="hidden lg:flex fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-md border-b border-white/10">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16">
             {/* Logo */}
-            <a 
-              href="#"
-              onClick={(e) => {
-                e.preventDefault();
-                window.scrollTo({ top: 0, behavior: "smooth" });
-              }}
-              className="flex items-center gap-3 hover:opacity-80 transition-opacity"
-            >
-              <img 
-                src="/favicon.ico" 
-                alt="Abhinaw Anand" 
-                className="h-8 w-8 md:h-10 md:w-10 rounded-lg"
-              />
-              <span className="text-xl md:text-2xl font-bold text-white">
-                Abhinaw Anand
-              </span>
-            </a>
+            <Link to="/" className="flex items-center gap-2">
+              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
+                <span className="text-white font-bold text-sm">AA</span>
+              </div>
+              <span className="text-white font-semibold">Abhinaw Anand</span>
+            </Link>
 
-            {/* Desktop Navigation */}
-            <div className="hidden md:flex items-center gap-8">
-              {navLinks.map((link) => (
-                <a
-                  key={link.href}
-                  href={link.href}
-                  onClick={(e) => {
-                    e.preventDefault();
-                    scrollToSection(link.href);
-                  }}
-                  className="text-sm font-medium text-white/80 hover:text-indigo-300 transition-colors relative group"
+            {/* Navigation Links */}
+            <div className="flex items-center gap-1">
+              {navItems.map((item) => (
+                <Link
+                  key={item.path}
+                  to={item.path}
+                  className={`flex items-center gap-2 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+                    isActive(item.path)
+                      ? "bg-gradient-to-r from-indigo-500/20 to-rose-500/20 text-white border border-indigo-500/30"
+                      : "text-white/70 hover:text-white hover:bg-white/10"
+                  }`}
                 >
-                  {link.label}
-                  <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-indigo-400 group-hover:w-full transition-all duration-300" />
-                </a>
+                  <item.icon className="h-4 w-4" />
+                  <span className="hidden xl:inline">{item.label}</span>
+                </Link>
               ))}
-              <Button
-                onClick={() => scrollToSection("#contact")}
-                className="bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25"
-              >
-                Let's Talk
-              </Button>
             </div>
-
-            {/* Mobile Menu Button */}
-            <button
-              onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-              className="md:hidden p-2 text-white/80 hover:text-indigo-300 transition-colors"
-            >
-              {isMobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-            </button>
           </div>
         </div>
       </nav>
 
-      {/* Mobile Menu */}
-      {isMobileMenuOpen && (
-        <div className="fixed inset-0 z-40 md:hidden">
-          <div 
-            className="absolute inset-0 bg-[#030303]/95 backdrop-blur-lg"
-            onClick={() => setIsMobileMenuOpen(false)}
-          />
-          <div className="relative h-full flex flex-col items-center justify-center gap-8 px-4">
-            {navLinks.map((link, index) => (
-              <a
-                key={link.href}
-                href={link.href}
-                onClick={(e) => {
-                  e.preventDefault();
-                  scrollToSection(link.href);
-                }}
-                className="text-2xl font-semibold text-white hover:text-indigo-300 transition-colors animate-fade-in"
-                style={{ animationDelay: `${index * 0.1}s` }}
-              >
-                {link.label}
-              </a>
-            ))}
+      {/* Mobile Navigation */}
+      <nav className="lg:hidden fixed top-0 left-0 right-0 z-50 bg-[#030303]/80 backdrop-blur-md border-b border-white/10">
+        <div className="container mx-auto px-4">
+          <div className="flex items-center justify-between h-16">
+            {/* Logo */}
+            <Link to="/" className="flex items-center gap-2">
+              <div className="w-8 h-8 bg-gradient-to-r from-indigo-500 to-rose-500 rounded-lg flex items-center justify-center">
+                <span className="text-white font-bold text-sm">AA</span>
+              </div>
+              <span className="text-white font-semibold">Abhinaw Anand</span>
+            </Link>
+
+            {/* Mobile Menu Button */}
             <Button
-              onClick={() => {
-                scrollToSection("#contact");
-                setIsMobileMenuOpen(false);
-              }}
-              size="lg"
-              className="bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 animate-fade-in"
-              style={{ animationDelay: `${navLinks.length * 0.1}s` }}
+              variant="ghost"
+              size="sm"
+              onClick={() => setIsOpen(!isOpen)}
+              className="text-white hover:bg-white/10"
             >
-              Let's Talk
+              {isOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
             </Button>
           </div>
         </div>
-      )}
+
+        {/* Mobile Menu */}
+        <AnimatePresence>
+          {isOpen && (
+            <motion.div
+              initial={{ opacity: 0, height: 0 }}
+              animate={{ opacity: 1, height: "auto" }}
+              exit={{ opacity: 0, height: 0 }}
+              transition={{ duration: 0.3 }}
+              className="bg-[#030303]/95 backdrop-blur-md border-t border-white/10"
+            >
+              <div className="container mx-auto px-4 py-4">
+                <div className="grid grid-cols-2 gap-2">
+                  {navItems.map((item) => (
+                    <Link
+                      key={item.path}
+                      to={item.path}
+                      onClick={() => setIsOpen(false)}
+                      className={`flex items-center gap-3 px-4 py-3 rounded-lg text-sm font-medium transition-all duration-300 ${
+                        isActive(item.path)
+                          ? "bg-gradient-to-r from-indigo-500/20 to-rose-500/20 text-white border border-indigo-500/30"
+                          : "text-white/70 hover:text-white hover:bg-white/10"
+                      }`}
+                    >
+                      <item.icon className="h-4 w-4" />
+                      {item.label}
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
+      </nav>
+
+      {/* Spacer for fixed navigation */}
+      <div className="h-16 lg:h-16" />
     </>
   );
 };

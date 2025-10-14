@@ -17,7 +17,7 @@ const Education = () => {
   };
 
   return (
-        <section id="education" className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+        <section className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
           {/* Background gradient */}
           <div className="absolute inset-0 bg-gradient-to-br from-violet-500/[0.03] via-transparent to-amber-500/[0.03] blur-3xl" />
 
