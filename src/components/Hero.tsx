@@ -246,20 +246,34 @@ const Hero = () => {
                 transition={{ duration: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
                 className="relative"
               >
-                <div className="relative">
-                  {/* Animated gradient glow */}
-                  <div className="absolute inset-0 bg-gradient-to-r from-indigo-500 via-rose-500 to-violet-500 rounded-full blur-3xl opacity-40 animate-pulse"></div>
+                <div className="relative group">
+                  {/* Gradient background glow */}
+                  <div className="absolute -inset-4 bg-gradient-to-r from-indigo-500 via-rose-500 to-violet-500 rounded-2xl blur-2xl opacity-20 group-hover:opacity-30 transition-opacity duration-500"></div>
                   
-                  {/* Photo container */}
+                  {/* Main photo card */}
                   <div className="relative">
-                    <img 
-                      src="/placeholder.svg" 
-                      alt="Abhinaw Anand" 
-                      className="relative h-64 w-64 md:h-80 md:w-80 lg:h-96 lg:w-96 rounded-full object-cover border-4 border-white/10 shadow-2xl"
-                    />
+                    {/* Geometric accent - top left */}
+                    <div className="absolute -top-4 -left-4 w-20 h-20 border-t-4 border-l-4 border-indigo-500/50 rounded-tl-2xl"></div>
                     
-                    {/* Decorative ring */}
-                    <div className="absolute inset-0 rounded-full border-2 border-white/5 animate-spin-slow" style={{ animationDuration: '20s' }}></div>
+                    {/* Geometric accent - bottom right */}
+                    <div className="absolute -bottom-4 -right-4 w-20 h-20 border-b-4 border-r-4 border-rose-500/50 rounded-br-2xl"></div>
+                    
+                    {/* Photo container with modern frame */}
+                    <div className="relative overflow-hidden rounded-2xl border-2 border-white/10 bg-gradient-to-br from-white/5 to-white/10 backdrop-blur-sm p-2">
+                      <img 
+                        src="/placeholder.svg" 
+                        alt="Abhinaw Anand" 
+                        className="relative w-64 h-80 md:w-80 md:h-96 lg:w-96 lg:h-[28rem] object-cover rounded-xl shadow-2xl"
+                      />
+                      
+                      {/* Gradient overlay on hover */}
+                      <div className="absolute inset-2 rounded-xl bg-gradient-to-t from-indigo-900/20 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
+                    </div>
+                    
+                    {/* Floating badge */}
+                    <div className="absolute -bottom-6 left-1/2 -translate-x-1/2 px-6 py-3 bg-gradient-to-r from-indigo-500/90 to-rose-500/90 backdrop-blur-md rounded-full border border-white/20 shadow-xl">
+                      <p className="text-white font-semibold text-sm whitespace-nowrap">Product Manager</p>
+                    </div>
                   </div>
                 </div>
               </motion.div>
