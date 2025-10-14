@@ -131,6 +131,23 @@ const Hero = () => {
       {/* Main content */}
       <div className="relative z-10 container mx-auto px-4 md:px-6">
         <div className="max-w-4xl mx-auto text-center">
+          {/* Profile Photo */}
+          <motion.div
+            initial={{ opacity: 0, scale: 0.5 }}
+            animate={{ opacity: 1, scale: 1 }}
+            transition={{ duration: 0.8, ease: [0.25, 0.4, 0.25, 1] }}
+            className="mb-8 md:mb-12"
+          >
+            <div className="relative inline-block">
+              <div className="absolute inset-0 bg-gradient-to-r from-indigo-500 via-rose-500 to-violet-500 rounded-full blur-2xl opacity-30 animate-pulse"></div>
+              <img 
+                src="/placeholder.svg" 
+                alt="Abhinaw Anand" 
+                className="relative h-32 w-32 md:h-40 md:w-40 rounded-full object-cover border-4 border-white/10 shadow-2xl"
+              />
+            </div>
+          </motion.div>
+
           {/* Badge */}
           <motion.div
             custom={0}

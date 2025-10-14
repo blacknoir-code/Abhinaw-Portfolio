@@ -50,9 +50,16 @@ const Navigation = () => {
                 e.preventDefault();
                 window.scrollTo({ top: 0, behavior: "smooth" });
               }}
-              className="text-xl md:text-2xl font-bold bg-gradient-to-r from-indigo-400 via-white to-rose-400 bg-clip-text text-transparent hover:opacity-80 transition-opacity"
+              className="flex items-center gap-3 hover:opacity-80 transition-opacity"
             >
-              Abhinaw Anand
+              <img 
+                src="/favicon.ico" 
+                alt="Abhinaw Anand" 
+                className="h-8 w-8 md:h-10 md:w-10 rounded-lg"
+              />
+              <span className="text-xl md:text-2xl font-bold text-white">
+                Abhinaw Anand
+              </span>
             </a>
 
             {/* Desktop Navigation */}
