@@ -138,7 +138,7 @@ const Contact = () => {
                 <Button 
                   size="lg"
                   variant="outline"
-                  className="border-white/30 hover:bg-rose-500/20 text-white hover:text-white backdrop-blur-sm hover:border-rose-500/50 transition-all duration-300"
+                  className="border-white/30 bg-white/5 hover:bg-rose-500/20 text-white hover:text-white backdrop-blur-sm hover:border-rose-500/50 transition-all duration-300"
                   asChild
                 >
                   <a href="/Abhinaw_Anand_Resume.pdf" download>

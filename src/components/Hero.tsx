@@ -198,13 +198,13 @@ const Hero = () => {
             </Button>
                     </Link>
                     <Link to="/contact">
-            <Button 
-              size="lg" 
-              variant="outline"
-                        className="w-full sm:w-auto border-white/30 hover:bg-indigo-500/20 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
-            >
-              Get In Touch
-            </Button>
+                      <Button 
+                        size="lg" 
+                        variant="outline"
+                        className="w-full sm:w-auto border-white/30 bg-white/5 hover:bg-indigo-500/20 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
+                      >
+                        Get In Touch
+                      </Button>
                     </Link>
                   </motion.div>
 
