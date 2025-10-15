@@ -128,7 +128,7 @@ const Hero = () => {
               className="left-[15%] sm:left-[20%] md:left-[25%] top-[3%] sm:top-[5%] md:top-[10%]"
             />
           </div>
-
+          
           {/* Main content */}
           <div className="relative z-10 container mx-auto px-4 sm:px-6 lg:px-8">
             <div className="max-w-7xl mx-auto">
@@ -158,13 +158,13 @@ const Hero = () => {
                   >
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 sm:mb-6 tracking-tight leading-tight">
                       <span className="bg-clip-text text-transparent bg-gradient-to-b from-white to-white/80">
-                        Abhinaw Anand
-                      </span>
+              Abhinaw Anand
+            </span>
                       <br />
                       <span className="bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 via-white/90 to-rose-300 text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
                         Transforming Ideas Into Impact
                       </span>
-                    </h1>
+          </h1>
                   </motion.div>
 
                   {/* Description */}
@@ -175,9 +175,9 @@ const Hero = () => {
                     animate="visible"
                   >
                     <p className="text-sm sm:text-base md:text-lg lg:text-xl text-white/80 mb-6 sm:mb-8 leading-relaxed font-light tracking-wide max-w-2xl mx-auto lg:mx-0">
-                      Transforming ideas into impactful products through data-driven strategy, 
-                      AI innovation, and user-centric design
-                    </p>
+            Transforming ideas into impactful products through data-driven strategy, 
+            AI innovation, and user-centric design
+          </p>
                   </motion.div>
 
                   {/* Buttons */}
@@ -189,26 +189,26 @@ const Hero = () => {
                     className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start items-center mb-6 sm:mb-8"
                   >
                     <Link to="/experience">
-                      <Button 
-                        size="lg" 
+            <Button 
+              size="lg" 
                         className="group w-full sm:w-auto bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 text-sm sm:text-base"
-                      >
-                        View My Work
+            >
+              View My Work
                         <ArrowRight className="ml-2 h-4 w-4 sm:h-5 sm:w-5 group-hover:translate-x-1 transition-transform" />
-                      </Button>
+            </Button>
                     </Link>
                     <Link to="/contact">
-                      <Button 
-                        size="lg" 
-                        variant="outline"
-                        className="w-full sm:w-auto border-white/30 hover:bg-white/10 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
-                      >
-                        Get In Touch
-                      </Button>
+            <Button 
+              size="lg" 
+              variant="outline"
+                        className="w-full sm:w-auto border-white/30 hover:bg-indigo-500/20 text-white hover:text-white backdrop-blur-sm hover:border-indigo-500/50 transition-all duration-300 text-sm sm:text-base"
+            >
+              Get In Touch
+            </Button>
                     </Link>
                   </motion.div>
 
-                  {/* Social Links */}
+          {/* Social Links */}
                   <motion.div
                     custom={4}
                     variants={fadeUpVariants}
@@ -216,24 +216,24 @@ const Hero = () => {
                     animate="visible"
                     className="flex gap-4 sm:gap-6 justify-center lg:justify-start"
                   >
-                    <a
-                      href="https://linkedin.com"
-                      target="_blank"
-                      rel="noopener noreferrer"
+            <a
+              href="https://linkedin.com"
+              target="_blank"
+              rel="noopener noreferrer"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-indigo-500/25"
-                    >
+            >
                       <Linkedin className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
-                    </a>
-                    <a
-                      href="https://github.com"
-                      target="_blank"
-                      rel="noopener noreferrer"
+            </a>
+            <a
+              href="https://github.com"
+              target="_blank"
+              rel="noopener noreferrer"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-rose-500/20 border border-white/20 hover:border-rose-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-rose-500/25"
-                    >
+            >
                       <Github className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
-                    </a>
-                    <a
-                      href="mailto:abhinaw@example.com"
+            </a>
+            <a
+              href="mailto:abhinaw@example.com"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-violet-500/20 border border-white/20 hover:border-violet-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-violet-500/25"
                     >
                       <Mail className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
@@ -288,7 +288,7 @@ const Hero = () => {
       {/* Bottom gradient overlay */}
       <div className="absolute inset-0 bg-gradient-to-t from-[#030303] via-transparent to-[#030303]/80 pointer-events-none" />
 
-          {/* Scroll indicator */}
+      {/* Scroll indicator */}
           <motion.div
             className="absolute bottom-4 sm:bottom-6 lg:bottom-8 left-1/2 -translate-x-1/2 z-20"
             initial={{ opacity: 0, y: 20 }}
@@ -297,7 +297,7 @@ const Hero = () => {
           >
             <div className="w-5 h-8 sm:w-6 sm:h-10 rounded-full border-2 border-white/30 flex items-start justify-center p-1.5 sm:p-2 animate-bounce">
               <div className="w-1 h-1.5 sm:h-2 rounded-full bg-white/60 animate-pulse" />
-            </div>
+        </div>
           </motion.div>
     </section>
   );

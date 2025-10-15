@@ -209,19 +209,19 @@ const Experience = () => {
             <TabsList className="grid w-full grid-cols-3 mb-8 bg-[#0a0a0a]/80 border-white/10 backdrop-blur-sm">
               <TabsTrigger 
                 value="entrepreneurial"
-                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-indigo-500/20 data-[state=active]:to-violet-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-indigo-500/20 data-[state=active]:to-violet-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white hover:bg-indigo-500/10 transition-all duration-300"
               >
                 Entrepreneurial
               </TabsTrigger>
               <TabsTrigger 
                 value="internships"
-                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-rose-500/20 data-[state=active]:to-amber-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-rose-500/20 data-[state=active]:to-amber-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white hover:bg-rose-500/10 transition-all duration-300"
               >
                 Internships
               </TabsTrigger>
               <TabsTrigger 
                 value="leadership"
-                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-cyan-500/20 data-[state=active]:to-indigo-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white"
+                className="data-[state=active]:bg-gradient-to-r data-[state=active]:from-cyan-500/20 data-[state=active]:to-indigo-500/20 data-[state=active]:text-white data-[state=active]:border-white/20 text-white/70 hover:text-white hover:bg-cyan-500/10 transition-all duration-300"
               >
                 Leadership
               </TabsTrigger>
