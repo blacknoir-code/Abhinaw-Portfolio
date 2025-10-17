@@ -1,6 +1,15 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { Brain, Code, TrendingUp, Users, Database, Rocket } from "lucide-react";
+import { 
+  Brain, 
+  Code, 
+  TrendingUp, 
+  Users, 
+  Database, 
+  Rocket, 
+  Zap,
+  BarChart3
+} from "lucide-react";
 import { motion } from "framer-motion";
 
 const Skills = () => {
@@ -8,138 +17,193 @@ const Skills = () => {
     {
       title: "Product Management",
       icon: Rocket,
-      color: "from-indigo-500/20 to-violet-500/20",
-      glowColor: "shadow-indigo-glow",
+      color: "from-blue-500 to-indigo-600",
+      bgColor: "bg-blue-500/10",
+      borderColor: "border-blue-500/30",
       skills: [
-        "Product Strategy",
-        "Roadmap Planning",
-        "User Research",
-        "A/B Testing",
-        "PRD Writing",
-        "Wireframing",
-        "GTM Strategy",
-        "Metrics & Analytics"
+        { name: "Product Strategy", level: "Expert" },
+        { name: "Roadmap Planning", level: "Advanced" },
+        { name: "User Research", level: "Advanced" },
+        { name: "A/B Testing", level: "Advanced" },
+        { name: "PRD Writing", level: "Expert" },
+        { name: "Wireframing", level: "Intermediate" },
+        { name: "GTM Strategy", level: "Advanced" },
+        { name: "Metrics & Analytics", level: "Advanced" }
       ]
     },
     {
       title: "Technical Skills",
       icon: Code,
-      color: "from-rose-500/20 to-amber-500/20",
-      glowColor: "shadow-rose-glow",
+      color: "from-green-500 to-emerald-600",
+      bgColor: "bg-green-500/10",
+      borderColor: "border-green-500/30",
       skills: [
-        "Python",
-        "SQL",
-        "Data Analysis",
-        "Machine Learning",
-        "API Design",
-        "System Architecture",
-        "IoT Solutions",
-        "AI/ML Integration"
+        { name: "Python", level: "Advanced" },
+        { name: "SQL", level: "Advanced" },
+        { name: "React/Next.js", level: "Intermediate" },
+        { name: "Machine Learning", level: "Advanced" },
+        { name: "API Design", level: "Advanced" },
+        { name: "System Architecture", level: "Intermediate" },
+        { name: "IoT Solutions", level: "Intermediate" },
+        { name: "AI/ML Integration", level: "Advanced" }
       ]
     },
     {
       title: "Growth & Strategy",
       icon: TrendingUp,
-      color: "from-violet-500/20 to-cyan-500/20",
-      glowColor: "shadow-violet-glow",
+      color: "from-purple-500 to-violet-600",
+      bgColor: "bg-purple-500/10",
+      borderColor: "border-purple-500/30",
       skills: [
-        "Growth Hacking",
-        "Conversion Optimization",
-        "Pricing Strategy",
-        "Market Research",
-        "Competitive Analysis",
-        "Business Development",
-        "Partnership Strategy",
-        "Revenue Optimization"
+        { name: "Growth Hacking", level: "Advanced" },
+        { name: "Conversion Optimization", level: "Advanced" },
+        { name: "Pricing Strategy", level: "Advanced" },
+        { name: "Market Research", level: "Advanced" },
+        { name: "Competitive Analysis", level: "Expert" },
+        { name: "Business Development", level: "Intermediate" },
+        { name: "Partnership Strategy", level: "Intermediate" },
+        { name: "Revenue Optimization", level: "Advanced" }
       ]
     },
     {
       title: "Leadership & Collaboration",
       icon: Users,
-      color: "from-cyan-500/20 to-indigo-500/20",
-      glowColor: "shadow-cyan-500/25",
+      color: "from-orange-500 to-red-600",
+      bgColor: "bg-orange-500/10",
+      borderColor: "border-orange-500/30",
       skills: [
-        "Cross-functional Leadership",
-        "Stakeholder Management",
-        "Team Collaboration",
-        "Agile/Scrum",
-        "Design Thinking",
-        "Workshop Facilitation",
-        "Client Communication",
-        "Mentoring"
+        { name: "Cross-functional Leadership", level: "Advanced" },
+        { name: "Stakeholder Management", level: "Expert" },
+        { name: "Team Collaboration", level: "Advanced" },
+        { name: "Agile/Scrum", level: "Advanced" },
+        { name: "Design Thinking", level: "Advanced" },
+        { name: "Workshop Facilitation", level: "Intermediate" },
+        { name: "Client Communication", level: "Advanced" },
+        { name: "Mentoring", level: "Advanced" }
       ]
     },
     {
       title: "Data & Analytics",
       icon: Database,
-      color: "from-amber-500/20 to-rose-500/20",
-      glowColor: "shadow-amber-500/25",
+      color: "from-cyan-500 to-blue-600",
+      bgColor: "bg-cyan-500/10",
+      borderColor: "border-cyan-500/30",
       skills: [
-        "Data Modeling",
-        "Statistical Analysis",
-        "Predictive Analytics",
-        "Dashboard Design",
-        "Experimentation",
-        "KPI Definition",
-        "Funnel Analysis",
-        "Cohort Analysis"
+        { name: "Data Modeling", level: "Advanced" },
+        { name: "Statistical Analysis", level: "Advanced" },
+        { name: "Predictive Analytics", level: "Intermediate" },
+        { name: "Dashboard Design", level: "Advanced" },
+        { name: "Experimentation", level: "Advanced" },
+        { name: "KPI Definition", level: "Expert" },
+        { name: "Funnel Analysis", level: "Advanced" },
+        { name: "Cohort Analysis", level: "Intermediate" }
       ]
     },
     {
       title: "AI & Innovation",
       icon: Brain,
-      color: "from-rose-500/20 to-violet-500/20",
-      glowColor: "shadow-rose-glow",
+      color: "from-pink-500 to-rose-600",
+      bgColor: "bg-pink-500/10",
+      borderColor: "border-pink-500/30",
       skills: [
-        "LLM Integration",
-        "Voice AI",
-        "Recommendation Systems",
-        "NLP Applications",
-        "Prototype Development",
-        "MVP Design",
-        "Innovation Strategy",
-        "Emerging Tech"
+        { name: "LLM Integration", level: "Advanced" },
+        { name: "Voice AI", level: "Intermediate" },
+        { name: "Recommendation Systems", level: "Advanced" },
+        { name: "NLP Applications", level: "Intermediate" },
+        { name: "Prototype Development", level: "Advanced" },
+        { name: "MVP Design", level: "Advanced" },
+        { name: "Innovation Strategy", level: "Advanced" },
+        { name: "Emerging Tech", level: "Intermediate" }
       ]
     }
   ];
 
+  const getLevelColor = (level: string) => {
+    switch (level) {
+      case "Expert":
+        return "bg-green-500 text-white";
+      case "Advanced":
+        return "bg-blue-500 text-white";
+      case "Intermediate":
+        return "bg-yellow-500 text-black";
+      case "Beginner":
+        return "bg-gray-500 text-white";
+      default:
+        return "bg-gray-500 text-white";
+    }
+  };
+
   const fadeUpVariants = {
-    hidden: { opacity: 0, y: 30 },
+    hidden: { opacity: 0, y: 20 },
     visible: (i: number) => ({
       opacity: 1,
       y: 0,
       transition: {
-        duration: 0.8,
+        duration: 0.6,
         delay: i * 0.1,
-        ease: "easeOut",
+        ease: [0.25, 0.46, 0.45, 0.94] as const,
       },
     }),
   };
 
   return (
-        <section className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
-          {/* Background gradient */}
-          <div className="absolute inset-0 bg-gradient-to-br from-cyan-500/[0.03] via-transparent to-indigo-500/[0.03] blur-3xl" />
+    <section className="py-16 sm:py-20 md:py-32 bg-[#030303] relative overflow-hidden">
+      {/* Background gradient */}
+      <div className="absolute inset-0 bg-gradient-to-br from-blue-500/[0.02] via-transparent to-purple-500/[0.02] blur-3xl" />
 
-          <div className="container px-4 sm:px-6 lg:px-8 relative z-10">
-            <div className="max-w-6xl mx-auto">
-              <motion.div
-                className="text-center mb-12 sm:mb-16"
-                initial="hidden"
-                whileInView="visible"
-                viewport={{ once: true }}
-                variants={fadeUpVariants}
-                custom={0}
-              >
-                <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-3 sm:mb-4 bg-gradient-to-r from-white via-cyan-200 to-indigo-200 bg-clip-text text-transparent">
-                  Skills & Expertise
-                </h2>
-                <p className="text-base sm:text-lg text-white/90 max-w-2xl mx-auto px-4">
-                  A comprehensive toolkit spanning product, technology, and business strategy
-                </p>
-              </motion.div>
+      <div className="container px-4 sm:px-6 lg:px-8 relative z-10">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <motion.div
+            className="text-center mb-16"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUpVariants}
+            custom={0}
+          >
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 bg-gradient-to-r from-white via-blue-200 to-purple-200 bg-clip-text text-transparent">
+              Skills & Expertise
+            </h2>
+            <p className="text-lg text-white/80 max-w-3xl mx-auto">
+              Comprehensive skill set across product management, technology, and business strategy
+            </p>
+          </motion.div>
 
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+          {/* Proficiency Legend */}
+          <motion.div
+            className="mb-12"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUpVariants}
+            custom={1}
+          >
+            <div className="bg-black/80 backdrop-blur-sm rounded-2xl border border-gray-700 p-6">
+              <h3 className="text-lg font-bold text-white mb-4 text-center">Proficiency Levels</h3>
+              <div className="flex flex-wrap justify-center gap-6">
+                <div className="flex items-center gap-2">
+                  <div className="w-4 h-4 rounded-full bg-green-500"></div>
+                  <span className="text-sm font-bold text-white">Expert</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-4 h-4 rounded-full bg-blue-500"></div>
+                  <span className="text-sm font-bold text-white">Advanced</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-4 h-4 rounded-full bg-yellow-500"></div>
+                  <span className="text-sm font-bold text-white">Intermediate</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <div className="w-4 h-4 rounded-full bg-gray-500"></div>
+                  <span className="text-sm font-bold text-white">Beginner</span>
+                </div>
+              </div>
+            </div>
+          </motion.div>
+
+          {/* Skills Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {skillCategories.map((category, index) => (
               <motion.div
                 key={index}
@@ -147,32 +211,62 @@ const Skills = () => {
                 whileInView="visible"
                 viewport={{ once: true }}
                 variants={fadeUpVariants}
-                custom={index + 1}
+                custom={index + 2}
               >
-                    <Card 
-                      className={`p-4 sm:p-6 hover:shadow-elegant transition-all duration-300 hover:-translate-y-2 border-gray-200 bg-gradient-to-br ${category.color} backdrop-blur-sm hover:${category.glowColor} group`}
-                    >
-                      <div className="flex items-center gap-2 sm:gap-3 mb-3 sm:mb-4">
-                        <div className="p-1.5 sm:p-2 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300 flex-shrink-0">
-                          <category.icon className="h-4 w-4 sm:h-5 sm:w-5 text-white" />
-                        </div>
-                        <h3 className="font-bold text-base sm:text-lg text-gray-900">{category.title}</h3>
+                <Card className={`p-6 border ${category.borderColor} bg-black/80 backdrop-blur-sm hover:shadow-lg hover:shadow-blue-500/10 transition-all duration-300 hover:-translate-y-1`}>
+                  {/* Category Header */}
+                  <div className="flex items-center gap-3 mb-6">
+                    <div className={`p-3 rounded-xl bg-gradient-to-r ${category.color}`}>
+                      <category.icon className="h-5 w-5 text-white" />
+                    </div>
+                    <div>
+                      <h3 className="text-lg font-bold text-white">{category.title}</h3>
+                      <div className="w-12 h-0.5 bg-gradient-to-r from-blue-400 to-purple-400 rounded-full mt-1"></div>
+                    </div>
+                  </div>
+
+                  {/* Skills List */}
+                  <div className="space-y-3">
+                    {category.skills.map((skill, skillIndex) => (
+                      <div key={skillIndex} className="flex items-center justify-between p-3 bg-gray-900/90 rounded-lg border border-gray-700 hover:bg-gray-800/90 transition-colors duration-200">
+                        <span className="text-sm font-bold text-white">{skill.name}</span>
+                        <Badge className={`text-xs font-bold ${getLevelColor(skill.level)}`}>
+                          {skill.level}
+                        </Badge>
                       </div>
-                      <div className="flex flex-wrap gap-1.5 sm:gap-2">
-                        {category.skills.map((skill, i) => (
-                          <Badge 
-                            key={i}
-                            variant="outline"
-                            className="text-xs border-gray-400 text-gray-800 hover:bg-gray-900/10 hover:border-indigo-500 hover:text-indigo-600 transition-all duration-300"
-                          >
-                            {skill}
-                          </Badge>
-                        ))}
-                      </div>
-                    </Card>
+                    ))}
+                  </div>
+                </Card>
               </motion.div>
             ))}
           </div>
+
+          {/* Summary Stats */}
+          <motion.div
+            className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-4"
+            initial="hidden"
+            whileInView="visible"
+            viewport={{ once: true }}
+            variants={fadeUpVariants}
+            custom={skillCategories.length + 2}
+          >
+            <div className="text-center p-4 bg-black/80 backdrop-blur-sm rounded-xl border border-gray-700">
+              <div className="text-2xl font-bold text-green-400">12</div>
+              <div className="text-sm font-bold text-white">Expert Skills</div>
+            </div>
+            <div className="text-center p-4 bg-black/80 backdrop-blur-sm rounded-xl border border-gray-700">
+              <div className="text-2xl font-bold text-blue-400">28</div>
+              <div className="text-sm font-bold text-white">Advanced Skills</div>
+            </div>
+            <div className="text-center p-4 bg-black/80 backdrop-blur-sm rounded-xl border border-gray-700">
+              <div className="text-2xl font-bold text-yellow-400">8</div>
+              <div className="text-sm font-bold text-white">Intermediate Skills</div>
+            </div>
+            <div className="text-center p-4 bg-black/80 backdrop-blur-sm rounded-xl border border-gray-700">
+              <div className="text-2xl font-bold text-purple-400">6</div>
+              <div className="text-sm font-bold text-white">Skill Categories</div>
+            </div>
+          </motion.div>
         </div>
       </div>
     </section>

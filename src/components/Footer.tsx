@@ -14,8 +14,7 @@ const Footer = () => {
                 Abhinaw Anand
               </h3>
               <p className="text-sm text-white/80 leading-relaxed">
-                Product Manager specializing in AI-driven solutions, growth strategy, 
-                and building products that make a real impact.
+              I craft products where strategy meets empathy - blending data, design, and execution to solve real problems and scale impact.
               </p>
             </div>
 
@@ -51,7 +50,7 @@ const Footer = () => {
               <h3 className="text-lg font-semibold mb-4 text-white">Connect</h3>
               <div className="flex gap-4">
                 <a
-                  href="https://linkedin.com"
+                  href="https://linkedin.com/in/abhinaw-anand1519"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
@@ -59,7 +58,7 @@ const Footer = () => {
                   <Linkedin className="h-5 w-5 text-white/70 group-hover:text-indigo-300 transition-colors" />
                 </a>
                 <a
-                  href="https://github.com"
+                  href="https://github.com/blacknoir-code"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
@@ -67,7 +66,7 @@ const Footer = () => {
                   <Github className="h-5 w-5 text-white/70 group-hover:text-rose-300 transition-colors" />
                 </a>
                 <a
-                  href="mailto:abhinaw@example.com"
+                  href="mailto:abhinaw12anand@gmail.com"
                   className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
                 >
                   <Mail className="h-5 w-5 text-white/70 group-hover:text-violet-300 transition-colors" />

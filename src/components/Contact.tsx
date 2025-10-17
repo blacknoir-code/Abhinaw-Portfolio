@@ -12,7 +12,7 @@ const Contact = () => {
       transition: {
         duration: 0.8,
         delay: i * 0.1,
-        ease: "easeOut",
+        ease: [0.25, 0.46, 0.45, 0.94] as const,
       },
     }),
   };
@@ -51,7 +51,7 @@ const Contact = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
                 {/* Email */}
                 <a
-                  href="mailto:abhinaw@example.com"
+                  href="mailto:abhinaw12anand@gmail.com"
                   className="flex items-center gap-4 p-4 rounded-xl border border-white/20 hover:border-indigo-400/50 hover:bg-indigo-500/10 transition-all duration-300 group"
                 >
                   <div className="p-3 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
@@ -60,7 +60,7 @@ const Contact = () => {
                   <div className="flex-1">
                         <p className="text-sm text-white/80 mb-1">Email</p>
                     <p className="font-semibold text-white group-hover:text-indigo-300 transition-colors">
-                      abhinaw@example.com
+                      abhinaw12anand@gmail.com
                     </p>
                   </div>
                   <ExternalLink className="h-5 w-5 text-white/60 group-hover:text-indigo-300 transition-colors" />
@@ -129,7 +129,7 @@ const Contact = () => {
                 <Button 
                   size="lg"
                   className="bg-gradient-to-r from-indigo-500/20 to-rose-500/20 hover:from-indigo-500/30 hover:to-rose-500/30 border border-indigo-500/30 text-white hover:text-white transition-all duration-300 backdrop-blur-sm shadow-lg hover:shadow-indigo-500/25 group"
-                  onClick={() => window.location.href = 'mailto:abhinaw@example.com'}
+                  onClick={() => window.location.href = 'mailto:abhinaw12anand@gmail.com'}
                 >
                   <Mail className="mr-2 h-5 w-5" />
                   Send a Message

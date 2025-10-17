@@ -145,7 +145,7 @@ const Hero = () => {
                   >
                     <Circle className="h-2 w-2 fill-rose-500/80" />
                     <span className="text-xs sm:text-sm text-white/60 tracking-wide">
-                      Product Manager & AI Strategist
+                      Aspiring AI Product Manager / Product Manager / Product Engineer
                     </span>
                   </motion.div>
 
@@ -158,11 +158,11 @@ const Hero = () => {
                   >
                     <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold mb-4 sm:mb-6 tracking-tight leading-tight">
                       <span className="bg-clip-text text-transparent bg-gradient-to-b from-white to-white/80">
-              Abhinaw Anand
+              Hi, It's me
             </span>
                       <br />
                       <span className="bg-clip-text text-transparent bg-gradient-to-r from-indigo-300 via-white/90 to-rose-300 text-2xl sm:text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
-                        Transforming Ideas Into Impact
+                        Abhinaw Anand
                       </span>
           </h1>
                   </motion.div>
@@ -217,7 +217,7 @@ const Hero = () => {
                     className="flex gap-4 sm:gap-6 justify-center lg:justify-start"
                   >
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/abhinaw-anand1519/"
               target="_blank"
               rel="noopener noreferrer"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-indigo-500/25"
@@ -225,7 +225,7 @@ const Hero = () => {
                       <Linkedin className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/blacknoir-code"
               target="_blank"
               rel="noopener noreferrer"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-rose-500/20 border border-white/20 hover:border-rose-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-rose-500/25"
@@ -233,7 +233,7 @@ const Hero = () => {
                       <Github className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
             </a>
             <a
-              href="mailto:abhinaw@example.com"
+              href="mailto:abhinaw12anand@gmail.com"
                       className="p-2.5 sm:p-3 rounded-full bg-white/5 hover:bg-violet-500/20 border border-white/20 hover:border-violet-500/50 transition-all duration-300 backdrop-blur-sm hover:shadow-lg hover:shadow-violet-500/25"
                     >
                       <Mail className="h-4 w-4 sm:h-5 sm:w-5 text-white/70 hover:text-white transition-colors" />
@@ -275,7 +275,7 @@ const Hero = () => {
                         
                         {/* Floating badge */}
                         <div className="absolute -bottom-4 sm:-bottom-5 lg:-bottom-6 left-1/2 -translate-x-1/2 px-4 sm:px-5 lg:px-6 py-2 sm:py-2.5 lg:py-3 bg-gradient-to-r from-indigo-500/90 to-rose-500/90 backdrop-blur-md rounded-full border border-white/20 shadow-xl">
-                          <p className="text-white font-semibold text-xs sm:text-sm whitespace-nowrap">Product Manager</p>
+                          <p className="text-white font-semibold text-xs sm:text-sm whitespace-nowrap">Aspiring Product Manager</p>
                         </div>
                       </div>
                     </div>

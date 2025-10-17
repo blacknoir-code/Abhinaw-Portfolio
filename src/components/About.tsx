@@ -5,6 +5,14 @@ import { motion } from "framer-motion";
 const About = () => {
   const highlights = [
     {
+      icon: GraduationCap,
+      value: "IIT KGP",
+      label: "BS-MS Dual Degree",
+      description: "MnC + Statistics & Data Science",
+      color: "from-amber-500/20 to-amber-600/20",
+      glowColor: "shadow-amber-500/25"
+    },
+    {
       icon: Briefcase,
       value: "4+",
       label: "Product Roles",
@@ -24,18 +32,11 @@ const About = () => {
       icon: TrendingUp,
       value: "43%",
       label: "Peak Conversion",
-      description: "Achieved at Rentfoxxy",
+      description: "Achieved in Internship's Project",
       color: "from-violet-500/20 to-violet-600/20",
       glowColor: "shadow-violet-glow"
-    },
-    {
-      icon: GraduationCap,
-      value: "IIT KGP",
-      label: "BS-MS Dual Degree",
-      description: "Math & Computing + Statistics",
-      color: "from-amber-500/20 to-amber-600/20",
-      glowColor: "shadow-amber-500/25"
     }
+    
   ];
 
   const fadeUpVariants = {
@@ -65,7 +66,7 @@ const About = () => {
                   About Me
                 </h2>
                 <p className="text-base sm:text-lg text-white/90 max-w-2xl mx-auto px-4">
-                  A blend of analytical thinking, technical expertise, and strategic product vision
+                I translate human needs into products that speak for themselves. I don’t just build products - I build purpose.
                 </p>
               </motion.div>
 
@@ -111,22 +112,19 @@ const About = () => {
                 <Card className="p-6 sm:p-8 md:p-12 shadow-elegant border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm">
                   <div className="prose prose-sm sm:prose-base lg:prose-lg max-w-none">
                     <p className="text-base sm:text-lg text-white leading-relaxed mb-4 sm:mb-6">
-                      I'm a <span className="font-semibold text-indigo-300">Product Manager</span> passionate about building 
-                      AI-driven solutions that solve real user problems. Currently co-founding{" "}
-                      <span className="font-semibold text-rose-300">Nexorea</span>, an AI mental wellness diary targeting India's 
-                      high-growth health market.
+                      I'm an <span className="font-semibold text-indigo-300">Aspiring Product Manager</span> passionate about building products that solve real problems and create meaningful impact. I thrive at the intersection of technology, strategy, and user experience, turning ideas into structured execution.
+                      Currently, I'm co-founding{" "}
+                      <span className="font-semibold text-rose-300">Nexorea</span>, an AI-powered mental wellness diary targeting India's 
+                      rapidly growing health market.
                     </p>
                     <p className="text-base sm:text-lg text-white leading-relaxed mb-4 sm:mb-6">
-                      My approach combines <span className="font-semibold text-indigo-300">rigorous data analysis</span>,{" "}
+                      My approach blends <span className="font-semibold text-indigo-300">data-driven insights</span>,{" "}
                       <span className="font-semibold text-violet-300">user research</span>, and{" "}
-                      <span className="font-semibold text-amber-300">strategic execution</span>. I've led products 
-                      from 0-to-1, securing investments, improving conversion rates by up to 43%, and launching 
-                      to thousands of users with 70%+ DAU retention.
+                      <span className="font-semibold text-amber-300">strategic execution</span>. I have hands-on experience in <span className="font-semibold text-amber-300">product roadmapping, go-to-market strategies, and cross-functional collaboration,</span> with a focus on scaling products, optimizing workflows, and driving business growth. I love working with teams, brainstorming ideas, and bringing them to life through a mix of strategy, data, and creativity.
                     </p>
                     <p className="text-base sm:text-lg text-white leading-relaxed">
-                      With a foundation in <span className="font-semibold text-white">Mathematics, Computing, and Statistics</span> from 
-                      IIT Kharagpur, I bridge the gap between technical possibilities and business impact, 
-                      turning insights into scalable product solutions.
+                      With a foundation in <span className="font-semibold text-rose-300">Mathematics and Computing</span> & <span className="font-semibold text-rose-300">Statistics and Data Science</span> from 
+                      <span className="font-semibold text-violet-300"> IIT Kharagpur</span>, I’ve built strong Data Science skills that help me bridge the gap between technical possibilities and business impact, turning insights into scalable product solutions. I’m a maker at heart and I love to build, learn, and lead, whether it’s crafting something new or perfecting an existing idea.
                     </p>
                   </div>
                 </Card>
