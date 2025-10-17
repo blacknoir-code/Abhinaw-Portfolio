@@ -125,7 +125,7 @@ const Education = () => {
               <div className="w-16 h-1 bg-gradient-to-r from-amber-400 to-orange-400 mx-auto rounded-full"></div>
             </div>
 
-            <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="grid grid-cols-1 xl:grid-cols-2 gap-8">
               {achievements.map((achievement, index) => (
                 <motion.div
                   key={index}
@@ -135,37 +135,46 @@ const Education = () => {
                   variants={fadeUpVariants}
                   custom={index + 2}
                 >
-                  <Card className={`p-6 border ${achievement.borderColor} ${achievement.bgColor} backdrop-blur-sm hover:shadow-lg hover:shadow-amber-500/20 transition-all duration-300 hover:-translate-y-2 group`}>
-                    <div className="flex items-start gap-4 mb-4">
+                  <Card className={`p-6 border ${achievement.borderColor} ${achievement.bgColor} backdrop-blur-sm hover:shadow-lg hover:shadow-amber-500/20 transition-all duration-300 hover:-translate-y-2 group h-full`}>
+                    <div className="flex items-start gap-4 mb-6">
                       <div className={`p-3 rounded-xl bg-gradient-to-r ${achievement.color} group-hover:shadow-lg group-hover:shadow-amber-500/25 transition-all duration-300 flex-shrink-0`}>
                         <achievement.icon className="h-6 w-6 text-white" />
                       </div>
                       <div className="flex-1 min-w-0">
-                        <div className="flex items-start justify-between mb-2">
-                          <h4 className="text-lg font-bold text-white group-hover:text-amber-300 transition-colors">
+                        <div className="flex items-start justify-between mb-3">
+                          <h4 className="text-xl font-bold text-white group-hover:text-amber-300 transition-colors leading-tight">
                             {achievement.title}
                           </h4>
-                          <Badge className={`text-xs font-medium bg-gradient-to-r ${achievement.color} text-white`}>
+                          <Badge className={`text-xs font-medium bg-gradient-to-r ${achievement.color} text-white px-3 py-1`}>
                             {achievement.level}
                           </Badge>
                         </div>
-                        <p className="text-amber-300 font-semibold text-sm mb-1">
+                        <p className="text-amber-300 font-semibold text-sm mb-2">
                           {achievement.organization} • {achievement.year}
                         </p>
-                        <p className="text-white/90 text-sm mb-2">
+                        <p className="text-white/90 text-sm mb-4">
                           {achievement.description}
                         </p>
                       </div>
                     </div>
                     
-                    <div className="bg-black/20 rounded-lg p-4 border border-white/10">
-                      <div className="flex items-center gap-2 mb-2">
-                        <Target className="h-4 w-4 text-amber-400" />
-                        <span className="text-sm font-semibold text-amber-300">Impact</span>
+                    <div className="bg-gradient-to-br from-black/30 to-black/20 rounded-lg p-5 border border-white/10 backdrop-blur-sm">
+                      <div className="flex items-center gap-2 mb-4">
+                        <div className="p-2 rounded-lg bg-gradient-to-r from-amber-500/20 to-orange-500/20">
+                          <Target className="h-4 w-4 text-amber-400" />
+                        </div>
+                        <span className="text-sm font-semibold text-amber-300">Key Impact</span>
                       </div>
-                      <p className="text-white/80 text-sm leading-relaxed">
-                        {achievement.details}
-                      </p>
+                      <div className="space-y-4">
+                        {achievement.details.split('•').map((detail, index) => (
+                          <div key={index} className="flex items-start gap-3">
+                            <div className="w-2 h-2 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 mt-1.5 flex-shrink-0"></div>
+                            <p className="text-white/85 text-sm leading-relaxed">
+                              {detail.trim()}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
                     </div>
                   </Card>
                 </motion.div>
