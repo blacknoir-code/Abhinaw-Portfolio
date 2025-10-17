@@ -23,7 +23,13 @@ const Education = () => {
       organization: "Tata Elxsi",
       year: "2024 • Received PPO",
       description: "Top 10 nationwide among 7,000+ teams",
-      details: "Objective: Secured Top 10 nationwide rank among 7,000+ teams, leading a 4-member team to develop an solution addressing critical navigation system challenges • Developed a software solution to tackle multipath interference in navigation systems, boosting signal accuracy by up to 30% in real-world scenarios • Proposed a robust and scalable toolkit of detection and error-correction algorithms, reducing signal interference across multiple navigation applications",
+      details: {
+        objective: "Secured Top 10 nationwide rank among 7,000+ teams, leading a 4-member team to develop an solution addressing critical navigation system challenges",
+        achievements: [
+          "Developed a software solution to tackle multipath interference in navigation systems, boosting signal accuracy by up to 30% in real-world scenarios",
+          "Proposed a robust and scalable toolkit of detection and error-correction algorithms, reducing signal interference across multiple navigation applications"
+        ]
+      },
       type: "Competition",
       level: "National",
       icon: Trophy,
@@ -36,7 +42,15 @@ const Education = () => {
       organization: "IIT Kharagpur",
       year: "2023",
       description: "Case Study Competition Winner",
-      details: "Objective: Built a B2C artisanal marketplace with scalable revenue, connecting artists to buyers and expanding market reach through user-focused features • Designed an e-commerce marketplace connecting 1,000+ artists with buyers, improving market access by 30% & ensuring fair compensation for artists • Developed a scalable revenue model with 4 streams, projected to increase artist income by 20% while ensuring financial sustainability of the platform • Built a comprehensive admin platform with 6 tools, enhancing artist efficiency by 25% and simplifying daily operations through streamlined features • Conducted market research with 150+ artists and 250+ consumers, identifying pain points and driving the creation of tailored, user-centric features",
+      details: {
+        objective: "Built a B2C artisanal marketplace with scalable revenue, connecting artists to buyers and expanding market reach through user-focused features",
+        achievements: [
+          "Designed an e-commerce marketplace connecting 1,000+ artists with buyers, improving market access by 30% & ensuring fair compensation for artists",
+          "Developed a scalable revenue model with 4 streams, projected to increase artist income by 20% while ensuring financial sustainability of the platform",
+          "Built a comprehensive admin platform with 6 tools, enhancing artist efficiency by 25% and simplifying daily operations through streamlined features",
+          "Conducted market research with 150+ artists and 250+ consumers, identifying pain points and driving the creation of tailored, user-centric features"
+        ]
+      },
       type: "Case Study",
       level: "Institute",
       icon: Award,
@@ -165,12 +179,30 @@ const Education = () => {
                         </div>
                         <span className="text-sm font-semibold text-amber-300">Key Impact</span>
                       </div>
-                      <div className="space-y-4">
-                        {achievement.details.split('•').map((detail, index) => (
+                      
+                      {/* Objective */}
+                      <div className="mb-4">
+                        <div className="flex items-start gap-3 mb-3">
+                          <div className="p-1.5 rounded-lg bg-gradient-to-r from-blue-500/20 to-indigo-500/20">
+                            <div className="w-2 h-2 rounded-full bg-gradient-to-r from-blue-400 to-indigo-400"></div>
+                          </div>
+                          <div className="flex-1">
+                            <p className="text-sm font-semibold text-blue-300 mb-1">Objective</p>
+                            <p className="text-white/85 text-sm leading-relaxed">
+                              {achievement.details.objective}
+                            </p>
+                          </div>
+                        </div>
+                      </div>
+
+                      {/* Achievements */}
+                      <div className="space-y-3">
+                        <p className="text-sm font-semibold text-amber-300 mb-2">Key Achievements:</p>
+                        {achievement.details.achievements.map((detail, index) => (
                           <div key={index} className="flex items-start gap-3">
                             <div className="w-2 h-2 rounded-full bg-gradient-to-r from-amber-400 to-orange-400 mt-1.5 flex-shrink-0"></div>
                             <p className="text-white/85 text-sm leading-relaxed">
-                              {detail.trim()}
+                              {detail}
                             </p>
                           </div>
                         ))}
