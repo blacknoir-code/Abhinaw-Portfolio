@@ -62,7 +62,7 @@ const Education = () => {
 
   const education = [
     {
-      institution: "IIT Kharagpur",
+      institution: "Indian Institute of Technology, Kharagpur",
       degree: "Dual Degree (BS-MS)",
       duration: "2021 - 2026",
       specialization: ["B.S. Mathematics and Computing", "M.S. Statistics and Data Science"],
@@ -74,10 +74,10 @@ const Education = () => {
       borderColor: "border-indigo-500/30"
     },
     {
-      institution: "Jawahar Navodaya Vidyalaya",
+      institution: "Jawahar Navodaya Vidyalaya, Munger",
       degree: "CBSE Class XII",
       duration: "2018 - 2020",
-      specialization: ["Science Stream"],
+      specialization: ["Science Stream | Additional: Computer Science (C++ & Python)"],
       cgpa: "92.8%",
       location: "Munger, Bihar",
       icon: BookOpen,
@@ -86,7 +86,7 @@ const Education = () => {
       borderColor: "border-cyan-500/30"
     },
     {
-      institution: "Jawahar Navodaya Vidyalaya",
+      institution: "Jawahar Navodaya Vidyalaya, Munger",
       degree: "CBSE Class X",
       duration: "2018",
       specialization: ["General Studies"],

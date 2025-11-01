@@ -23,7 +23,7 @@ const Contact = () => {
       <div className="absolute inset-0 bg-gradient-to-br from-violet-500/[0.03] via-transparent to-indigo-500/[0.03] blur-3xl" />
       
       <div className="container px-4 relative z-10">
-        <div className="max-w-4xl mx-auto">
+        <div className="max-w-6xl mx-auto">
           <motion.div 
             className="text-center mb-12"
             initial="hidden"
@@ -47,80 +47,61 @@ const Contact = () => {
             variants={fadeUpVariants}
             custom={1}
           >
-            <Card className="p-8 md:p-12 shadow-elegant border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm">
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+            <Card className="p-8 md:p-12 lg:p-16 shadow-elegant border-white/10 bg-[#0a0a0a]/90 backdrop-blur-sm">
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10 mb-8">
                 {/* Email */}
                 <a
                   href="mailto:abhinaw12anand@gmail.com"
-                  className="flex items-center gap-4 p-4 rounded-xl border border-white/20 hover:border-indigo-400/50 hover:bg-indigo-500/10 transition-all duration-300 group"
+                  className="flex items-center gap-4 lg:gap-6 p-5 lg:p-6 rounded-xl border border-white/20 hover:border-indigo-400/50 hover:bg-indigo-500/10 transition-all duration-300 group min-w-0"
                 >
-                  <div className="p-3 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300">
-                    <Mail className="h-6 w-6 text-white" />
+                  <div className="p-3 lg:p-4 rounded-lg bg-gradient-to-r from-indigo-500 to-violet-500 group-hover:shadow-lg group-hover:shadow-indigo-500/25 transition-all duration-300 shrink-0">
+                    <Mail className="h-6 w-6 lg:h-7 lg:w-7 text-white" />
                   </div>
-                  <div className="flex-1">
-                        <p className="text-sm text-white/80 mb-1">Email</p>
-                    <p className="font-semibold text-white group-hover:text-indigo-300 transition-colors">
+                  <div className="flex-1 min-w-0">
+                        <p className="text-sm lg:text-base text-white/80 mb-1">Email</p>
+                    <p className="font-semibold text-base lg:text-lg text-white group-hover:text-indigo-300 transition-colors break-words">
                       abhinaw12anand@gmail.com
                     </p>
                   </div>
-                  <ExternalLink className="h-5 w-5 text-white/60 group-hover:text-indigo-300 transition-colors" />
+                  <ExternalLink className="h-5 w-5 lg:h-6 lg:w-6 text-white/60 group-hover:text-indigo-300 transition-colors shrink-0" />
                 </a>
 
                 {/* LinkedIn */}
                 <a
-                  href="https://linkedin.com/in/abhinaw-anand"
+                  href="https://www.linkedin.com/in/abhinaw-anand1519/"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-4 p-4 rounded-xl border border-white/20 hover:border-rose-400/50 hover:bg-rose-500/10 transition-all duration-300 group"
+                  className="flex items-center gap-4 lg:gap-6 p-5 lg:p-6 rounded-xl border border-white/20 hover:border-rose-400/50 hover:bg-rose-500/10 transition-all duration-300 group min-w-0"
                 >
-                  <div className="p-3 rounded-lg bg-gradient-to-r from-rose-500 to-amber-500 group-hover:shadow-lg group-hover:shadow-rose-500/25 transition-all duration-300">
-                    <Linkedin className="h-6 w-6 text-white" />
+                  <div className="p-3 lg:p-4 rounded-lg bg-gradient-to-r from-rose-500 to-amber-500 group-hover:shadow-lg group-hover:shadow-rose-500/25 transition-all duration-300 shrink-0">
+                    <Linkedin className="h-6 w-6 lg:h-7 lg:w-7 text-white" />
                   </div>
-                  <div className="flex-1">
-                        <p className="text-sm text-white/80 mb-1">LinkedIn</p>
-                    <p className="font-semibold text-white group-hover:text-rose-300 transition-colors">
+                  <div className="flex-1 min-w-0">
+                        <p className="text-sm lg:text-base text-white/80 mb-1">LinkedIn</p>
+                    <p className="font-semibold text-base lg:text-lg text-white group-hover:text-rose-300 transition-colors break-words">
                       Abhinaw Anand
                     </p>
                   </div>
-                  <ExternalLink className="h-5 w-5 text-white/60 group-hover:text-rose-300 transition-colors" />
+                  <ExternalLink className="h-5 w-5 lg:h-6 lg:w-6 text-white/60 group-hover:text-rose-300 transition-colors shrink-0" />
                 </a>
 
                 {/* GitHub */}
                 <a
-                  href="https://github.com/abhinaw-anand"
+                  href="https://github.com/blacknoir-code"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center gap-4 p-4 rounded-xl border border-white/20 hover:border-violet-400/50 hover:bg-violet-500/10 transition-all duration-300 group"
+                  className="flex items-center gap-4 lg:gap-6 p-5 lg:p-6 rounded-xl border border-white/20 hover:border-violet-400/50 hover:bg-violet-500/10 transition-all duration-300 group min-w-0"
                 >
-                  <div className="p-3 rounded-lg bg-gradient-to-r from-violet-500 to-cyan-500 group-hover:shadow-lg group-hover:shadow-violet-500/25 transition-all duration-300">
-                    <Github className="h-6 w-6 text-white" />
+                  <div className="p-3 lg:p-4 rounded-lg bg-gradient-to-r from-violet-500 to-cyan-500 group-hover:shadow-lg group-hover:shadow-violet-500/25 transition-all duration-300 shrink-0">
+                    <Github className="h-6 w-6 lg:h-7 lg:w-7 text-white" />
                   </div>
-                  <div className="flex-1">
-                        <p className="text-sm text-white/80 mb-1">GitHub</p>
-                    <p className="font-semibold text-white group-hover:text-violet-300 transition-colors">
-                      @abhinaw-anand
+                  <div className="flex-1 min-w-0">
+                        <p className="text-sm lg:text-base text-white/80 mb-1">GitHub</p>
+                    <p className="font-semibold text-base lg:text-lg text-white group-hover:text-violet-300 transition-colors break-words">
+                      @blacknoir-code
                     </p>
                   </div>
-                  <ExternalLink className="h-5 w-5 text-white/60 group-hover:text-violet-300 transition-colors" />
-                </a>
-
-                {/* Nexorea */}
-                <a
-                  href="https://nexorea.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-4 p-4 rounded-xl border border-white/20 hover:border-amber-400/50 hover:bg-amber-500/10 transition-all duration-300 group"
-                >
-                  <div className="p-3 rounded-lg bg-gradient-to-r from-amber-500 to-rose-500 group-hover:shadow-lg group-hover:shadow-amber-500/25 transition-all duration-300">
-                    <ExternalLink className="h-6 w-6 text-white" />
-                  </div>
-                  <div className="flex-1">
-                        <p className="text-sm text-white/80 mb-1">Current Venture</p>
-                    <p className="font-semibold text-white group-hover:text-amber-300 transition-colors">
-                      Nexorea.com
-                    </p>
-                  </div>
-                  <ExternalLink className="h-5 w-5 text-white/60 group-hover:text-amber-300 transition-colors" />
+                  <ExternalLink className="h-5 w-5 lg:h-6 lg:w-6 text-white/60 group-hover:text-violet-300 transition-colors shrink-0" />
                 </a>
               </div>
 

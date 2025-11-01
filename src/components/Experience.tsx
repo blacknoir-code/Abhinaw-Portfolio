@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { Building2, Rocket, TrendingUp, Target, Award, Users } from "lucide-react";
+import { Building2, Rocket, TrendingUp, Target, Award, Users, ExternalLink, Linkedin, Trophy, GraduationCap, Calendar, UserCheck } from "lucide-react";
 import { motion } from "framer-motion";
 
 const Experience = () => {
@@ -11,15 +11,35 @@ const Experience = () => {
       role: "Co-Founder & Product Architect",
       period: "Apr 2025 - Present",
       icon: Rocket,
-      description: "AI Mental Wellness Diary",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=300&fit=crop",
+      description: "We are Nexorea, We heal you.",
+      image: "https://images.unsplash.com/photo-1487058792275-0ad4aaf24ca7?w=400&h=300&fit=crop",
+      website: "https://nexorea.com/",
+      linkedin: "https://www.linkedin.com/company/nexorea/",
       achievements: [
         "Led pre-MVP in 12 weeks with 48+ user interviews and 7 design sprints",
         "Designed architecture for 6,000+ DAUs with <200ms latency (35% faster)",
         "Built AI-powered mood dashboard validated with 150+ users (62% engagement lift)",
         "Prototyped 5-persona voice-AI validated by 80+ users (68% preference rate)"
       ],
-      skills: ["Product Strategy", "AI/ML", "User Research", "MVP Development"]
+      skills: [
+        "Product Strategy",
+        "AI/ML",
+        "User Research",
+        "MVP Development",
+        "Product Management",
+        "User-Centric Design",
+        "Feature Requirement Documentation (FRD)",
+        "MVP Scoping",
+        "User Flow & Journey Mapping",
+        "Database Design (Relational Databases)",
+        "PostgreSQL",
+        "UI/UX Design",
+        "Prototyping",
+        "Applied AI",
+        "Feature Engineering",
+        "Sentiment Analysis",
+        "Generative AI"
+      ]
     }
   ];
 
@@ -29,28 +49,31 @@ const Experience = () => {
       role: "Founder's Office Intern",
       period: "May 2025 - Jul 2025",
       icon: Building2,
-      description: "Strategic growth & IoT-enabled solutions",
-      image: "https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=400&h=300&fit=crop",
+      description: "Built IoT-enabled security and pricing solutions for Rentfoxxy’s B2B laptop rental platform, driving growth, product-market fit, and strategic investment",
+      image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=400&h=300&fit=crop",
+      website: "https://rentfoxxy.com/",
+      linkedin: "https://www.linkedin.com/company/rentfoxxy/",
       achievements: [
-        "Secured INR 4 Cr investment through OEM partnerships in Shenzhen",
-        "Increased sales conversion from 30% to 43% by redesigning B2B funnel",
-        "Protected INR 35L revenue with IoT lock-and-deactivate system (Intel partnership)",
-        "Reduced churn from 32% to 17% through dynamic pricing & UX improvements"
+        "Secured INR 4 Cr investment & cut procurement costs by 18% through OEM partnerships in China, enhancing product-market fit with custom laptops",
+        "Increased sales conversion by 28% by optimizing the B2B sales funnel, reducing supply chain delays, and shortening lead-to-deal cycle time by 22%",
+        "Drove INR 35L annual revenue protection by enabling remote lock and auto-deactivation through an IoT solution with Intel, reducing asset misuse by 45%",
+        "Delivered +25% user engagement and +15% retention through dynamic pricing and UI/UX enhancements, boosting feature adoption and reducing churn"
       ],
-      skills: ["Growth Strategy", "IoT", "B2B Sales", "Partnership Development"]
+      skills: ["Growth Strategy", "Foreign Partnership", "B2B Sales", "Partnership Development", "Product-Market Fit", "User Research", "User Surveys", "Cross-functional Leadership"]
     },
     {
       company: "Datsol Solution",
       role: "Product Management Intern",
       period: "May 2024 - Jul 2024",
       icon: Target,
-      description: "Student placement communication platform",
-      image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&h=300&fit=crop",
+      description: "Worked with founders to drive product ideation, define stakeholder workflows, and launch solutions, aligning features with user needs and growth",
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=400&h=300&fit=crop",
+      website: "https://datsolsolutions.com/",
+      linkedin: "https://www.linkedin.com/company/datsolsolutions",
       achievements: [
-        "Launched Notifetch to 5,000+ students in 5 days (70% DAU in week 1)",
-        "Reduced placement info delays from 1 day to <1 hour",
-        "Raised attendance from 52% to 78% through user feedback integration",
-        "Increased adoption from 60% to 85% across 4 cohorts"
+        "Onboarded 5,000+ students in 5 days with the launch of Notifetch, achieving 70% DAU in week 1 and reducing placement information delays by 40%",
+        "Completed 30+ user interviews and 700+ surveys across 4 cohorts, uncovering engagement blockers and driving 25% higher attendance and adoption",
+        "Collaborated with engineering and design teams to define product requirements, database logic, and growth plans, boosting engagement and visibility"
       ],
       skills: ["Product Launch", "User Surveys", "Cross-functional Leadership"]
     },
@@ -59,13 +82,15 @@ const Experience = () => {
       role: "Strategy & Product Management Intern",
       period: "Feb 2024 - Jun 2024",
       icon: TrendingUp,
-      description: "Product roadmaps & GTM execution",
-      image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=400&h=300&fit=crop",
+      description: "Partnered with CPO to drive product innovation, GTM execution, and strategic initiatives, aligning product roadmaps with measurable business growth",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
+      website: "https://www.inspireinfosol.com/",
+      linkedin: "https://www.linkedin.com/company/inspire-infosol-pvt-ltd/",
       achievements: [
-        "Reduced project delays from 60% to 42% with structured GTM planning",
-        "Drove 25% lift in early acquisition through PMF refinement",
-        "Improved cross-functional velocity by 18% with PRDs and wireframes",
-        "Boosted decision accuracy from 65% to 90% with pre-MVP prototypes"
+        "Delivered 25% cost savings and reduced delays by 15% through pre-launch GTM strategy, improving scheduling efficiency and driving faster adoption",
+        "Boosted early customer acquisition by 25% by refining product-market fit through 10+ competitor and customer analyses, defining clear value proposition",
+        "Improved cross-functional velocity by 18% by translating user insights into PRDs, wireframes, and roadmaps, ensuring delivery aligned with business KPIs",
+        "Increased decision-making accuracy by 25% and accelerated iteration cycles by building pre-MVP prototypes with rule engines and predictive workflows"
       ],
       skills: ["GTM Strategy", "PRDs", "Wireframing", "Product-Market Fit"]
     }
@@ -73,19 +98,75 @@ const Experience = () => {
 
   const leadership = [
     {
-      company: "Student Leadership Position",
-      role: "Position of Responsibility",
-      period: "2023 - 2024",
-      icon: Users,
-      description: "Leadership and team management experience",
-      image: "https://images.unsplash.com/photo-1523580494863-6f3031224c94?w=400&h=300&fit=crop",
+      company: "Nehru Hall of Residence, IIT Kharagpur",
+      role: "Second Senate Member",
+      period: "Aug'24 - Apr'25",
+      icon: Award,
+      description: "Apex representative at Nehru Hall and one of 48 Senators in IIT Kharagpur's highest student body, shaping decisions impacting 17,000+ students",
+      image: "https://images.unsplash.com/photo-1556761175-b413da4baf72?w=400&h=300&fit=crop",
       achievements: [
-        "Led cross-functional teams to deliver strategic initiatives",
-        "Organized and managed campus-wide events and programs",
-        "Mentored junior students and facilitated knowledge sharing",
-        "Coordinated with administration for policy improvements"
+        "Mobilized INR 16.7 Cr alumni funds to renovate 240 rooms and modernize amenities, boosting student living standards via \"Nehru ka Tempo\" initiative",
+        "Led 45 council members across 3 tiers, managing INR 22.5 Lakh fund to optimize strategy & execution, improving resource efficiency and accountability",
+        "Achieved 2 of 3 GC wins in a decade in Technology and Socult, boosting team performance, participation, and hall reputation and achieving the best hall record"
       ],
-      skills: ["Team Leadership", "Event Management", "Mentorship", "Stakeholder Management"]
+      skills: ["Strategic Planning", "Fund Management", "Strategic Planning", "Team Leadership", "Stakeholder Management"]
+    },
+    {
+      company: "Inter IIT Cultural Meet 6.0, IIT Kharagpur",
+      role: "Organising Team Head",
+      period: "Oct' 23 - Jan'24",
+      icon: Trophy,
+      description: "Pioneered the conceptualization and execution of IIT Kharagpur's Inter IIT Cultural Meet, attracting participation of 3900+ students from all 23 IITs",
+      image: "https://images.unsplash.com/photo-1475721027785-f74eccf877e2?w=400&h=300&fit=crop",
+      achievements: [
+        "Secured INR 1.8 Cr through formalization with the Ministry of Culture, GOI, enabling comprehensive event planning and high-quality programming",
+        "Led 40+ member cross-functional team, orchestrating accommodation and procurement to ensure seamless logistics and zero operational delays",
+        "Drafted the inaugural constitution and engineered a live crowd monitoring portal, establishing operational and safety protocols for future editions"
+      ],
+      skills: ["Event Management", "Fundraising", "Cross-functional Leadership", "Constitution Drafting", "Logistics Management"]
+    },
+    {
+      company: "Technology Students' Gymkhana, IIT Kharagpur",
+      role: "Secretary: Fine Arts and Modelling",
+      period: "Apr' 22 - Apr'23",
+      icon: GraduationCap,
+      description: "Managed large-scale initiatives at IIT, orchestrating 46 events and championships that fostered inclusivity, innovation, and student participation",
+      image: "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=400&h=300&fit=crop",
+      achievements: [
+        "Spearheaded 4 General Championship events, 4 Open-IIT events, and a 5-day fresher's induction, streamlining onboarding for 2,000+ students in 2022",
+        "Directed end-to-end core logistics for the Gold-winning KGP team at Inter-IIT Cultural Meet 5.0, enhancing efficiency in travel, bookings, and screenings",
+        "Orchestrated 46 events, proactively initiating innovative programs and cultivating an inclusive, vibrant environment for 15,000+ students at IIT KGP"
+      ],
+      skills: ["Event Orchestration", "Student Engagement", "Logistics Management", "Team Coordination", "Program Development"]
+    },
+    {
+      company: "Nehru Hall of Residence, IIT Kharagpur",
+      role: "Social and Cultural Coordinator",
+      period: "Aug' 23 - April'24",
+      icon: Calendar,
+      description: "Led cultural teams and initiatives at Nehru Hall of Residence, organizing events and managing resources to foster community engagement and cultural excellence",
+      image: "https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?w=400&h=300&fit=crop",
+      achievements: [
+        "Spearheaded various Cultural teams of Nehru Hall of Residence to win the overall Social & Cultural General Championship 23-24 Gold",
+        "Led Nehru Hall of Residence's Cultural Contingent to win 6 Golds and 3 Silvers in the Gymkhana So-Cult General Championship 23-24",
+        "Organized the first-ever \"Social & Cultural Night\" in Nehru Hall of Residence, attracting an impressive audience of over 400 hall boarders",
+        "Managed the Hall of Residence's Social and Cultural budget of over 4 lakh rupees, utilizing it to conduct various events for the boarders"
+      ],
+      skills: ["Cultural Event Management", "Team Leadership", "Budget Management", "Community Building", "Strategic Planning"]
+    },
+    {
+      company: "Dakshana Alumni Network (DAAN) Council",
+      role: "College Representative",
+      period: "Oct' 22 - Oct'23",
+      icon: UserCheck,
+      description: "Represented IIT Kharagpur in the Dakshana Alumni Network Council, coordinating educational initiatives and alumni engagement across Bengal and Arunachal Pradesh",
+      image: "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=400&h=300&fit=crop",
+      achievements: [
+        "Demonstrated adeptness in coordinating 120+ exam invigilators, flawlessly executing JDST exams in the Bengal and Arunachal region",
+        "Successfully organized INSPIRE sessions in Bengal & Arunachal Pradesh high schools, inspiring students to pursue Medical & engineering",
+        "Efficiently managed & meticulously coordinated engaging Dakshana alumni meetings & guest talk sessions, for the students of IIT & others"
+      ],
+      skills: ["Alumni Coordination", "Event Organization", "Educational Outreach", "Stakeholder Management", "Community Engagement"]
     }
   ];
 
@@ -133,7 +214,33 @@ const Experience = () => {
               </div>
               
               <div className="flex-1">
-                <h3 className="text-2xl font-bold text-white mb-2">{exp.company}</h3>
+                <div className="flex items-center gap-3 mb-2 flex-wrap">
+                  <h3 className="text-2xl font-bold text-white">{exp.company}</h3>
+                  <div className="flex items-center gap-3">
+                    {exp.website && (
+                      <a
+                        href={exp.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-indigo-400 hover:text-indigo-300 transition-colors duration-300 text-sm font-medium"
+                      >
+                        <ExternalLink className="h-4 w-4" />
+                        <span>Website</span>
+                      </a>
+                    )}
+                    {exp.linkedin && (
+                      <a
+                        href={exp.linkedin}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1 text-indigo-400 hover:text-indigo-300 transition-colors duration-300 text-sm font-medium"
+                      >
+                        <Linkedin className="h-4 w-4" />
+                        <span>LinkedIn</span>
+                      </a>
+                    )}
+                  </div>
+                </div>
                     <div className="flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-4 text-white/80 mb-2">
                       <span className="font-semibold text-indigo-300">{exp.role}</span>
                       <span className="hidden sm:inline">•</span>

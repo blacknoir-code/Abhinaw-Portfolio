@@ -7,58 +7,49 @@ import { Link } from "react-router-dom";
 const Blogs = () => {
   const blogs = [
     {
-      title: "Building Products with AI: Lessons from Nexorea",
-      date: "March 2025",
+      title: "The Product Manager's Guide to User Research",
+      date: "October 2025",
       readTime: "8 min read",
-      description: "How we built an AI-powered mental wellness platform from scratch, validated it with 150+ users, and achieved 62% higher engagement through strategic product decisions.",
-      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
-      tags: ["AI/ML", "Product Management", "Startups"],
+      description: "Key frameworks and techniques for conducting effective user interviews, surveys, and usability testing that actually drive product decisions.",
+      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
+      tags: ["User Research", "Product Management", "Framework"],
       link: "/blog/1"
     },
     {
-      title: "From 0 to 5000 Users in 5 Days: The Notifetch Story",
-      date: "February 2025",
-      readTime: "6 min read",
-      description: "A deep dive into rapid product launches, user acquisition strategies, and how we achieved 70% DAU in the first week through data-driven iteration.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
-      tags: ["Product Launch", "Growth", "Case Study"],
+      title: "Data-Driven Product Development: A Practical Guide",
+      date: "October 2025",
+      readTime: "8 min read",
+      description: "How to leverage analytics, A/B testing, and user feedback to make informed product decisions and drive measurable business outcomes.",
+      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
+      tags: ["Analytics", "Data Science", "Product Strategy"],
       link: "/blog/2"
     },
     {
       title: "IoT in B2B: Protecting Revenue Through Smart Hardware",
-      date: "January 2025",
-      readTime: "7 min read",
-      description: "How we leveraged IoT technology to protect INR 35L in revenue and reduce asset misuse by 62% in a competitive rental market.",
+      date: "September 2025",
+      readTime: "4 min read",
+      description: "How we leveraged IoT technology to protect INR 35L in revenue and reduce asset misuse by 62% in a competitive laptop rental market.",
       image: "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&h=400&fit=crop",
       tags: ["IoT", "B2B", "Product Innovation"],
       link: "/blog/3"
     },
     {
-      title: "The Product Manager's Guide to User Research",
-      date: "December 2024",
-      readTime: "10 min read",
-      description: "Key frameworks and techniques for conducting effective user interviews, surveys, and usability testing that actually drive product decisions.",
-      image: "https://images.unsplash.com/photo-1552664730-d307ca884978?w=600&h=400&fit=crop",
-      tags: ["User Research", "Product Management", "Framework"],
+      title: "Building Products with AI: Lessons from Nexorea",
+      date: "August 2025",
+      readTime: "6 min read",
+      description: "How we built an AI-powered mental wellness platform from scratch, validated it with 150+ users, and predicted to achieve 62% higher engagement through strategic product decisions.",
+      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&h=400&fit=crop",
+      tags: ["AI/ML", "Product Management", "Startups"],
       link: "/blog/4"
     },
     {
-      title: "Designing for Scale: Architecture Decisions at 6K+ DAU",
-      date: "November 2024",
-      readTime: "9 min read",
-      description: "Technical architecture decisions, performance optimizations, and scalability considerations when building products for thousands of daily active users.",
-      image: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&h=400&fit=crop",
-      tags: ["Architecture", "Scalability", "Performance"],
+      title: "From 0 to 5000 Users in 5 Days: The Notifetch Story",
+      date: "July 2025",
+      readTime: "3.5 min read",
+      description: "A deep dive into rapid product launches, user acquisition strategies, and how we achieved 70% DAU in the first week through data-driven iteration.",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      tags: ["Product Launch", "Growth", "Case Study"],
       link: "/blog/5"
-    },
-    {
-      title: "Data-Driven Product Development: A Practical Guide",
-      date: "October 2024",
-      readTime: "8 min read",
-      description: "How to leverage analytics, A/B testing, and user feedback to make informed product decisions and drive measurable business outcomes.",
-      image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop",
-      tags: ["Analytics", "Data Science", "Product Strategy"],
-      link: "/blog/6"
     }
   ];
 

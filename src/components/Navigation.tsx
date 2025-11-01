@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import { Menu, X, Home, User, GraduationCap, Briefcase, FolderOpen, Code, BookOpen, Mail } from "lucide-react";
+import { Menu, X, Home, User, GraduationCap, Briefcase, Code, BookOpen, Mail } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const Navigation = () => {
@@ -13,7 +13,6 @@ const Navigation = () => {
     { path: "/about", label: "About", icon: User },
     { path: "/education", label: "Education", icon: GraduationCap },
     { path: "/experience", label: "Experience", icon: Briefcase },
-    { path: "/projects", label: "Projects", icon: FolderOpen },
     { path: "/skills", label: "Skills", icon: Code },
     { path: "/blogs", label: "Blogs", icon: BookOpen },
     { path: "/contact", label: "Contact", icon: Mail },

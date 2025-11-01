@@ -1,4 +1,5 @@
 import { Github, Linkedin, Mail, ExternalLink } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -23,23 +24,18 @@ const Footer = () => {
               <h3 className="text-lg font-semibold mb-4 text-white">Quick Links</h3>
               <ul className="space-y-2">
                 {[
-                  { label: "About", href: "#about" },
-                  { label: "Experience", href: "#experience" },
-                  { label: "Projects", href: "#projects" },
-                  { label: "Skills", href: "#skills" },
-                  { label: "Contact", href: "#contact" }
+                  { label: "About", href: "/about" },
+                  { label: "Experience", href: "/experience" },
+                  { label: "Skills", href: "/skills" },
+                  { label: "Contact", href: "/contact" }
                 ].map((link) => (
                   <li key={link.href}>
-                    <a
-                      href={link.href}
-                      onClick={(e) => {
-                        e.preventDefault();
-                        document.querySelector(link.href)?.scrollIntoView({ behavior: "smooth" });
-                      }}
+                    <Link
+                      to={link.href}
                       className="text-sm text-white/80 hover:text-indigo-300 transition-colors"
                     >
                       {link.label}
-                    </a>
+                    </Link>
                   </li>
                 ))}
               </ul>
@@ -50,7 +46,7 @@ const Footer = () => {
               <h3 className="text-lg font-semibold mb-4 text-white">Connect</h3>
               <div className="flex gap-4">
                 <a
-                  href="https://linkedin.com/in/abhinaw-anand1519"
+                  href="https://www.linkedin.com/in/abhinaw-anand1519/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
@@ -70,14 +66,6 @@ const Footer = () => {
                   className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
                 >
                   <Mail className="h-5 w-5 text-white/70 group-hover:text-violet-300 transition-colors" />
-                </a>
-                <a
-                  href="https://nexorea.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="p-3 rounded-lg bg-white/5 hover:bg-indigo-500/20 border border-white/20 hover:border-indigo-500/50 transition-all duration-300 group"
-                >
-                  <ExternalLink className="h-5 w-5 text-white/70 group-hover:text-amber-300 transition-colors" />
                 </a>
               </div>
             </div>

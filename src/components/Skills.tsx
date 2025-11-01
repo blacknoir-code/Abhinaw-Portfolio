@@ -22,11 +22,11 @@ const Skills = () => {
       borderColor: "border-blue-500/30",
       skills: [
         { name: "Product Strategy", level: "Expert" },
+        { name: "PRD Writing", level: "Expert" },
         { name: "Roadmap Planning", level: "Advanced" },
         { name: "User Research", level: "Advanced" },
         { name: "A/B Testing", level: "Advanced" },
-        { name: "PRD Writing", level: "Expert" },
-        { name: "Wireframing", level: "Intermediate" },
+        { name: "Wireframing", level: "Advanced" },
         { name: "GTM Strategy", level: "Advanced" },
         { name: "Metrics & Analytics", level: "Advanced" }
       ]
@@ -40,12 +40,11 @@ const Skills = () => {
       skills: [
         { name: "Python", level: "Advanced" },
         { name: "SQL", level: "Advanced" },
-        { name: "React/Next.js", level: "Intermediate" },
         { name: "Machine Learning", level: "Advanced" },
-        { name: "API Design", level: "Advanced" },
-        { name: "System Architecture", level: "Intermediate" },
-        { name: "IoT Solutions", level: "Intermediate" },
-        { name: "AI/ML Integration", level: "Advanced" }
+        { name: "AI/ML Integration", level: "Intermediate" },
+        { name: "React/Next.js", level: "Beginner" },
+        { name: "API Design", level: "Beginner" },
+        { name: "System Architecture", level: "Beginner" }
       ]
     },
     {
@@ -55,14 +54,14 @@ const Skills = () => {
       bgColor: "bg-purple-500/10",
       borderColor: "border-purple-500/30",
       skills: [
+        { name: "Competitive Analysis", level: "Expert" },
         { name: "Growth Hacking", level: "Advanced" },
         { name: "Conversion Optimization", level: "Advanced" },
         { name: "Pricing Strategy", level: "Advanced" },
         { name: "Market Research", level: "Advanced" },
-        { name: "Competitive Analysis", level: "Expert" },
         { name: "Business Development", level: "Intermediate" },
         { name: "Partnership Strategy", level: "Intermediate" },
-        { name: "Revenue Optimization", level: "Advanced" }
+        { name: "Revenue Optimization", level: "Intermediate" }
       ]
     },
     {
@@ -72,12 +71,11 @@ const Skills = () => {
       bgColor: "bg-orange-500/10",
       borderColor: "border-orange-500/30",
       skills: [
-        { name: "Cross-functional Leadership", level: "Advanced" },
+        { name: "Cross-functional Leadership", level: "Expert" },
         { name: "Stakeholder Management", level: "Expert" },
-        { name: "Team Collaboration", level: "Advanced" },
+        { name: "Team Collaboration", level: "Expert" },
         { name: "Agile/Scrum", level: "Advanced" },
         { name: "Design Thinking", level: "Advanced" },
-        { name: "Workshop Facilitation", level: "Intermediate" },
         { name: "Client Communication", level: "Advanced" },
         { name: "Mentoring", level: "Advanced" }
       ]
@@ -89,13 +87,13 @@ const Skills = () => {
       bgColor: "bg-cyan-500/10",
       borderColor: "border-cyan-500/30",
       skills: [
-        { name: "Data Modeling", level: "Advanced" },
-        { name: "Statistical Analysis", level: "Advanced" },
-        { name: "Predictive Analytics", level: "Intermediate" },
-        { name: "Dashboard Design", level: "Advanced" },
-        { name: "Experimentation", level: "Advanced" },
+        { name: "Experimentation", level: "Expert" },
         { name: "KPI Definition", level: "Expert" },
+        { name: "Dashboard Design", level: "Advanced" },
         { name: "Funnel Analysis", level: "Advanced" },
+        { name: "Data Modeling", level: "Intermediate" },
+        { name: "Statistical Analysis", level: "Intermediate" },
+        { name: "Predictive Analytics", level: "Intermediate" },
         { name: "Cohort Analysis", level: "Intermediate" }
       ]
     },
@@ -106,14 +104,14 @@ const Skills = () => {
       bgColor: "bg-pink-500/10",
       borderColor: "border-pink-500/30",
       skills: [
-        { name: "LLM Integration", level: "Advanced" },
-        { name: "Voice AI", level: "Intermediate" },
         { name: "Recommendation Systems", level: "Advanced" },
-        { name: "NLP Applications", level: "Intermediate" },
         { name: "Prototype Development", level: "Advanced" },
         { name: "MVP Design", level: "Advanced" },
         { name: "Innovation Strategy", level: "Advanced" },
-        { name: "Emerging Tech", level: "Intermediate" }
+        { name: "NLP Applications", level: "Intermediate" },
+        { name: "Emerging Tech", level: "Intermediate" },
+        { name: "LLM Integration", level: "Beginner" },
+        { name: "Voice AI", level: "Beginner" }
       ]
     }
   ];
